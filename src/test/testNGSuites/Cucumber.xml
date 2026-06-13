@@ -1,0 +1,85 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<!--Before Suite  STCM-->
+
+<suite thread-count="1" data-provider-thread-count="1"  parallel="tests" verbose="1" name="Unified Test" annotations="JDK">
+<!--Before Test-->
+
+    <test name="TDD- API" junit="false" preserve-order="true">
+
+        <classes>
+            <!--Before Class-->
+            <class name="bddRunner.API">
+            </class>
+            <!--After Class-->
+        </classes>
+    </test>
+
+    <test name="TDD- WEB - FireFox" junit="false" preserve-order="true">
+        <parameter name = "Browser" value="FireFox"/>
+        <parameter name = "Proxy" value="false"/>
+        <classes>
+            <!--Before Class-->
+            <class name="bddRunner.Web_FireFox">
+
+            </class>
+            <!--After Class-->
+        </classes>
+    </test>
+
+    <test name="TDD- WEB - Chrome" junit="false" preserve-order="true">
+        <parameter name = "Browser" value="chrome"/>
+        <parameter name = "Proxy" value="true"/>
+            <!--Before Class-->
+            <classes>
+                <!--Before Class-->
+                <class name="bddRunner.Web_Chrome">
+
+                </class>
+                <!--After Class-->
+            </classes>
+            <!--After Class-->
+
+    </test>
+
+    <test name="TDD- MOBILE" junit="false" preserve-order="true">
+        <parameter name = "Mapp" value="wikipedia-2-7-50406-huawei-2022-06-14.apk"/>
+        <parameter name = "appActivity" value="org.wikipedia.main.MainActivity"/>
+        <parameter name = "appPackage" value="org.wikipedia.alpha"/>
+        <parameter name = "device" value="RFCT423R8BK"/>
+        <parameter name = "version" value="13"/>
+        <parameter name = "Automator" value="UiAutomator2"/>
+        <parameter name = "Browser" value="chrome"/>
+        <parameter name = "Proxy" value="false"/>
+        <classes>
+            <!--Before Class-->
+            <class name="bddRunner.Mobile">
+
+            </class>
+            <!--After Class-->
+        </classes>
+    </test>
+    <test name="TDD- DESKTOP" junit="false" preserve-order="true">
+        <parameter name = "App" value="Microsoft.WindowsCalculator_8wekyb3d8bbwe!App"/>
+        <classes>
+            <!--Before Class-->
+            <class name="bddRunner.Desktop">
+
+            </class>
+            <!--After Class-->
+        </classes>
+    </test>
+    <test name="TDD- Performance" junit="false" preserve-order="true">
+
+        <classes>
+            <!--Before Class-->
+            <class name="bddRunner.Performance">
+
+            </class>
+            <!--After Class-->
+        </classes>
+    </test>
+
+</suite>
+
+<!--After Suite-->
+

@@ -1,0 +1,721 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1596991863351,8297,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,199913,358,1,1,null,0,132,2574
+1596991863472,8297,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,199913,358,1,1,https://www.saksoft.com/,4588,0,2574
+1596991871782,18027,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,498307,1300,1,1,null,0,74796,1903
+1596991878919,5806,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,172349,431,1,1,https://www.saksoft.com/application-services/,3418,0,703
+1596991928445,6324,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,152758,442,1,1,https://www.saksoft.com/information-management-services/,2773,0,584
+1596991958706,5897,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,173200,427,1,1,https://www.saksoft.com/testing-services/,2820,0,616
+1596994793333,7370,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,199928,358,1,1,null,0,445,3468
+1596994793763,7370,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,199928,358,1,1,https://www.saksoft.com/,5439,0,3468
+1596994801229,13997,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,498277,1300,1,1,null,0,86948,1772
+1596994832087,4708,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,172329,431,1,1,https://www.saksoft.com/application-services/,2474,0,608
+1596994878667,4363,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,152753,442,1,1,https://www.saksoft.com/information-management-services/,2415,0,584
+1596994897246,4926,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,173195,427,1,1,https://www.saksoft.com/testing-services/,3006,0,580
+1597039451612,5906,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,196303,358,1,1,null,0,231,2652
+1597039451837,5906,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,196303,358,1,1,https://www.saksoft.com/,3988,0,2652
+1597039457758,14707,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,481221,1300,1,1,null,0,72411,1644
+1597039474901,5034,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,166133,431,1,1,https://www.saksoft.com/application-services/,3129,0,558
+1597039524688,5215,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,147287,442,1,1,https://www.saksoft.com/information-management-services/,3285,0,549
+1597039540417,4458,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,167801,427,1,1,https://www.saksoft.com/testing-services/,2859,0,537
+1597050068779,9018,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,196460,358,1,1,null,0,245,3635
+1597050069014,9018,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,196460,358,1,1,https://www.saksoft.com/,6839,0,3635
+1597050078099,20561,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,479601,1300,1,1,null,0,77652,1701
+1597050107533,4582,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,166123,431,1,1,https://www.saksoft.com/application-services/,2615,0,588
+1597050148219,11879,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,146482,442,1,1,https://www.saksoft.com/information-management-services/,9965,0,554
+1597050172210,4100,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,166996,427,1,1,https://www.saksoft.com/testing-services/,2164,0,559
+1604277871290,9694,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233152,358,1,1,null,0,291,5734
+1604277871578,9694,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233152,358,1,1,https://www.saksoft.com/,8741,0,5734
+1604277881301,11252,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450087,1144,1,1,null,0,63202,335
+1604277892642,3784,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174202,379,1,1,https://www.saksoft.com/application-services/,2526,0,0
+1604277934009,4266,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137341,390,1,1,https://www.saksoft.com/information-management-services/,3458,0,335
+1604277952553,3202,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138544,375,1,1,https://www.saksoft.com/testing-services/,2468,0,0
+1604278357437,8155,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233178,358,1,1,null,0,147,4327
+1604278357579,8155,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233178,358,1,1,https://www.saksoft.com/,7136,0,4327
+1604278365749,10944,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450067,1144,1,1,null,0,91156,339
+1604278402828,3750,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174242,379,1,1,https://www.saksoft.com/application-services/,2575,0,0
+1604278444376,3921,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137320,390,1,1,https://www.saksoft.com/information-management-services/,2884,0,339
+1604278464576,3273,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138505,375,1,1,https://www.saksoft.com/testing-services/,2516,0,0
+1604278453590,8234,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233164,358,1,1,null,0,166,3996
+1604278453752,8234,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233164,358,1,1,https://www.saksoft.com/,6724,0,3996
+1604278461999,11006,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450131,1144,1,1,null,0,77157,327
+1604278498059,3708,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174197,379,1,1,https://www.saksoft.com/application-services/,2709,0,0
+1604278533632,3830,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137362,390,1,1,https://www.saksoft.com/information-management-services/,3020,0,327
+1604278546695,3468,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138572,375,1,1,https://www.saksoft.com/testing-services/,2519,0,0
+1604278586992,8116,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233170,358,1,1,null,0,274,4147
+1604278587263,8116,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233170,358,1,1,https://www.saksoft.com/,7130,0,4147
+1604278595392,11741,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450118,1144,1,1,null,0,61080,313
+1604278606049,4157,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174225,379,1,1,https://www.saksoft.com/application-services/,2916,0,0
+1604278640491,3259,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137342,390,1,1,https://www.saksoft.com/information-management-services/,2289,0,0
+1604278663888,4325,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138551,375,1,1,https://www.saksoft.com/testing-services/,3524,0,313
+1604278876748,7815,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233140,358,1,1,null,0,140,3795
+1604278876885,7815,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233140,358,1,1,https://www.saksoft.com/,6841,0,3795
+1604278884713,11637,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450100,1144,1,1,null,0,83821,337
+1604278918107,3869,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174213,379,1,1,https://www.saksoft.com/application-services/,2893,0,0
+1604278950013,4259,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137324,390,1,1,https://www.saksoft.com/information-management-services/,3202,0,337
+1604278976662,3509,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138563,375,1,1,https://www.saksoft.com/testing-services/,2583,0,0
+1604279154321,7823,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233190,358,1,1,null,0,148,4000
+1604279154466,7823,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233190,358,1,1,https://www.saksoft.com/,6775,0,4000
+1604279162301,12596,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450165,1144,1,1,null,0,66410,314
+1604279177144,3858,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174214,379,1,1,https://www.saksoft.com/application-services/,2853,0,0
+1604279210521,4693,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137367,390,1,1,https://www.saksoft.com/information-management-services/,3952,0,0
+1604279237263,4045,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138584,375,1,1,https://www.saksoft.com/testing-services/,3232,0,314
+1604279242719,7942,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233160,358,1,1,null,0,167,4024
+1604279242879,7942,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233160,358,1,1,https://www.saksoft.com/,6833,0,4024
+1604279250839,11692,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450118,1144,1,1,null,0,75762,321
+1604279261056,4441,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174198,379,1,1,https://www.saksoft.com/application-services/,3453,0,0
+1604279316525,3808,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137318,390,1,1,https://www.saksoft.com/information-management-services/,2880,0,321
+1604279334849,3443,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138602,375,1,1,https://www.saksoft.com/testing-services/,2701,0,0
+1604279769444,10877,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233152,358,1,1,null,0,151,3943
+1604279769591,10877,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233152,358,1,1,https://www.saksoft.com/,9922,0,3943
+1604279780482,15887,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450130,1144,1,1,null,0,85408,307
+1604279800221,7347,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174209,379,1,1,https://www.saksoft.com/application-services/,6604,0,0
+1604279863803,4453,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137354,390,1,1,https://www.saksoft.com/information-management-services/,3661,0,307
+1604279877690,4087,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138567,375,1,1,https://www.saksoft.com/testing-services/,3315,0,0
+1604372939483,9711,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233178,358,1,1,null,0,149,5746
+1604372939630,9711,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233178,358,1,1,https://www.saksoft.com/,8380,0,5746
+1604372949367,22277,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450132,1144,1,1,null,0,54905,335
+1604372975389,4115,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174235,379,1,1,https://www.saksoft.com/application-services/,3095,0,0
+1604372999222,6096,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137325,390,1,1,https://www.saksoft.com/information-management-services/,5351,0,0
+1604373014483,12066,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138572,375,1,1,https://www.saksoft.com/testing-services/,11269,0,335
+1604373470792,9023,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233167,358,1,1,null,0,373,5225
+1604373471174,9023,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233167,358,1,1,https://www.saksoft.com/,7976,0,5225
+1604373480226,10976,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450173,1144,1,1,null,0,85780,311
+1604373510947,4148,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174233,379,1,1,https://www.saksoft.com/application-services/,3168,0,0
+1604373559189,3711,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137341,390,1,1,https://www.saksoft.com/information-management-services/,2922,0,311
+1604373573867,3117,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138599,375,1,1,https://www.saksoft.com/testing-services/,2407,0,0
+1604375943290,23786,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233152,358,1,1,null,0,556,12193
+1604375943840,23786,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233152,358,1,1,https://www.saksoft.com/,15067,0,12193
+1604375967894,16535,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450055,1144,1,1,null,0,72497,324
+1604375996630,9267,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174183,379,1,1,https://www.saksoft.com/application-services/,3604,0,0
+1604376038238,3909,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137322,390,1,1,https://www.saksoft.com/information-management-services/,3104,0,324
+1604376053567,3359,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138550,375,1,1,https://www.saksoft.com/testing-services/,2623,0,0
+1604392155537,10807,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233213,358,1,1,null,0,387,6734
+1604392155921,10807,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233213,358,1,1,https://www.saksoft.com/,9675,0,6734
+1604392166747,15739,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450180,1144,1,1,null,0,53583,331
+1604392167510,3807,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174250,379,1,1,https://www.saksoft.com/application-services/,2884,0,0
+1604392213588,7029,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137354,390,1,1,https://www.saksoft.com/information-management-services/,6227,0,0
+1604392231165,4903,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138576,375,1,1,https://www.saksoft.com/testing-services/,4091,0,331
+1604414155469,8709,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233187,358,1,1,null,0,147,4190
+1604414155612,8709,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233187,358,1,1,https://www.saksoft.com/,7380,0,4190
+1604414164334,13235,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450127,1144,1,1,null,0,85687,361
+1604414192390,3825,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174195,379,1,1,https://www.saksoft.com/application-services/,2709,0,0
+1604414231385,4131,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137367,390,1,1,https://www.saksoft.com/information-management-services/,3134,0,361
+1604414257977,5279,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138565,375,1,1,https://www.saksoft.com/testing-services/,4402,0,0
+1604414651350,8052,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233188,358,1,1,null,0,181,3672
+1604414651529,8052,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233188,358,1,1,https://www.saksoft.com/,7029,0,3672
+1604414659592,12354,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450180,1144,1,1,null,0,64525,343
+1604414669028,3693,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174233,379,1,1,https://www.saksoft.com/application-services/,2769,0,0
+1604414711910,5455,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137343,390,1,1,https://www.saksoft.com/information-management-services/,4485,0,343
+1604414733265,3206,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138604,375,1,1,https://www.saksoft.com/testing-services/,2500,0,0
+1604420817503,8316,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233191,358,1,1,null,0,200,4104
+1604420817700,8316,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233191,358,1,1,https://www.saksoft.com/,6905,0,4104
+1604420826036,11608,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450183,1144,1,1,null,0,94555,354
+1604420857574,3579,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174241,379,1,1,https://www.saksoft.com/application-services/,2672,0,0
+1604420901625,4515,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137372,390,1,1,https://www.saksoft.com/information-management-services/,3612,0,354
+1604420928687,3514,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138570,375,1,1,https://www.saksoft.com/testing-services/,2785,0,0
+1604421113010,7527,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233180,358,1,1,null,0,144,3455
+1604421113153,7527,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233180,358,1,1,https://www.saksoft.com/,6318,0,3455
+1604421120690,11349,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450159,1144,1,1,null,0,55853,309
+1604421135433,3790,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174196,379,1,1,https://www.saksoft.com/application-services/,2802,0,0
+1604421169235,3622,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137379,390,1,1,https://www.saksoft.com/information-management-services/,2869,0,0
+1604421183955,3937,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138584,375,1,1,https://www.saksoft.com/testing-services/,2984,0,309
+1604478235254,10226,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233175,358,1,1,null,0,184,4761
+1604478235434,10226,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233175,358,1,1,https://www.saksoft.com/,9216,0,4761
+1604478245703,15776,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450140,1144,1,1,null,0,70089,324
+1604478263142,3485,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174236,379,1,1,https://www.saksoft.com/application-services/,2537,0,0
+1604478306854,7887,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137313,390,1,1,https://www.saksoft.com/information-management-services/,7120,0,324
+1604478327165,4404,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138591,375,1,1,https://www.saksoft.com/testing-services/,3684,0,0
+1604491122001,10619,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233198,358,1,1,null,0,523,6071
+1604491122523,10619,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233198,358,1,1,https://www.saksoft.com/,9478,0,6071
+1604491133218,25249,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450127,1144,1,1,null,0,65465,306
+1604491150839,3827,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174206,379,1,1,https://www.saksoft.com/application-services/,2687,0,0
+1604491187290,4911,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137357,390,1,1,https://www.saksoft.com/information-management-services/,4136,0,306
+1604491207421,16511,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138564,375,1,1,https://www.saksoft.com/testing-services/,15596,0,0
+1604492031379,7291,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233179,358,1,1,null,0,114,3269
+1604492031489,7291,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233179,358,1,1,https://www.saksoft.com/,6365,0,3269
+1604492038798,12661,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450163,1144,1,1,null,0,92656,322
+1604492071396,4814,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174237,379,1,1,https://www.saksoft.com/application-services/,4076,0,0
+1604492116641,4044,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137346,390,1,1,https://www.saksoft.com/information-management-services/,3244,0,322
+1604492140313,3803,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138580,375,1,1,https://www.saksoft.com/testing-services/,3087,0,0
+1604492613673,7491,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233162,358,1,1,null,0,114,3463
+1604492613788,7491,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233162,358,1,1,https://www.saksoft.com/,6574,0,3463
+1604492621291,14323,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450152,1144,1,1,null,0,81623,311
+1604492641816,4232,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174224,379,1,1,https://www.saksoft.com/application-services/,3199,0,0
+1604492691385,4000,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137355,390,1,1,https://www.saksoft.com/information-management-services/,3092,0,311
+1604492711146,6091,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138573,375,1,1,https://www.saksoft.com/testing-services/,5374,0,0
+1604493398854,9132,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233226,358,1,1,null,0,359,5087
+1604493399219,9132,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233226,358,1,1,https://www.saksoft.com/,7985,0,5087
+1604493408383,13256,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450177,1144,1,1,null,0,67663,351
+1604493424476,5029,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174231,379,1,1,https://www.saksoft.com/application-services/,4025,0,0
+1604493465724,4168,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137363,390,1,1,https://www.saksoft.com/information-management-services/,3333,0,351
+1604493485243,4059,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138583,375,1,1,https://www.saksoft.com/testing-services/,3143,0,0
+1604493814953,12055,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233180,358,1,1,null,0,379,6072
+1604493815333,12055,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233180,358,1,1,https://www.saksoft.com/,10919,0,6072
+1604493827413,17699,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450147,1144,1,1,null,0,70664,329
+1604493845315,4196,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174211,379,1,1,https://www.saksoft.com/application-services/,2967,0,0
+1604493882779,4070,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137347,390,1,1,https://www.saksoft.com/information-management-services/,3118,0,329
+1604493906342,9433,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138589,375,1,1,https://www.saksoft.com/testing-services/,8701,0,0
+1604494550296,8301,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233190,358,1,1,null,0,104,4547
+1604494550400,8301,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233190,358,1,1,https://www.saksoft.com/,7388,0,4547
+1604494558708,11064,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450131,1144,1,1,null,0,76880,337
+1604494570588,3429,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174227,379,1,1,https://www.saksoft.com/application-services/,2692,0,0
+1604494627337,3914,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137319,390,1,1,https://www.saksoft.com/information-management-services/,3097,0,337
+1604494642933,3721,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138585,375,1,1,https://www.saksoft.com/testing-services/,2760,0,0
+1604496981370,9541,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233193,358,1,1,null,0,247,4027
+1604496981615,9541,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233193,358,1,1,https://www.saksoft.com/,8540,0,4027
+1604496991316,16199,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450178,1144,1,1,null,0,71554,609
+1604497027572,7818,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174220,379,1,1,https://www.saksoft.com/application-services/,6858,0,0
+1604497057087,4293,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137377,390,1,1,https://www.saksoft.com/information-management-services/,3488,0,609
+1604497074981,4088,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138581,375,1,1,https://www.saksoft.com/testing-services/,3128,0,0
+1604497451294,8028,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233178,358,1,1,null,0,134,4226
+1604497451424,8028,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233178,358,1,1,https://www.saksoft.com/,6966,0,4226
+1604497459464,12323,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450186,1144,1,1,null,0,79098,342
+1604497479221,4571,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174265,379,1,1,https://www.saksoft.com/application-services/,3610,0,0
+1604497531590,3949,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137342,390,1,1,https://www.saksoft.com/information-management-services/,3167,0,342
+1604497547082,3803,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138579,375,1,1,https://www.saksoft.com/testing-services/,2889,0,0
+1604499183085,12143,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,233200,358,1,1,null,0,216,4646
+1604499183297,12143,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,233200,358,1,1,https://www.saksoft.com/,11244,0,4646
+1604499195483,11391,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,450155,1144,1,1,null,0,74935,351
+1604499195605,4002,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,174234,379,1,1,https://www.saksoft.com/application-services/,3075,0,0
+1604499250330,4091,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,137334,390,1,1,https://www.saksoft.com/information-management-services/,3253,0,351
+1604499278511,3298,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,138587,375,1,1,https://www.saksoft.com/testing-services/,2573,0,0
+1610603323682,6629,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,227955,358,1,1,null,0,291,4019
+1610603323977,6629,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,227955,358,1,1,https://www.saksoft.com/,5927,0,4019
+1610603330867,16463,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,424567,1144,1,1,null,0,92864,155
+1610603355296,1773,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,165851,379,1,1,https://www.saksoft.com/application-services/,1436,0,0
+1610603402780,12469,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,128758,390,1,1,https://www.saksoft.com/information-management-services/,11795,0,155
+1610603437973,2221,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,129958,375,1,1,https://www.saksoft.com/testing-services/,1646,0,0
+1610603998862,19153,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,227968,358,1,1,null,0,313,3233
+1610603999171,19153,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,227968,358,1,1,https://www.saksoft.com/,18051,0,3233
+1610604018359,7945,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,424584,1144,1,1,null,0,85695,181
+1610604049594,2307,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,165851,379,1,1,https://www.saksoft.com/application-services/,1616,0,0
+1610604082602,2895,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,128780,390,1,1,https://www.saksoft.com/information-management-services/,2028,0,181
+1610604109255,2743,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,129953,375,1,1,https://www.saksoft.com/testing-services/,2090,0,0
+1610604790394,6569,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,227925,358,1,1,null,0,392,4029
+1610604790783,6569,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,227925,358,1,1,https://www.saksoft.com/,5544,0,4029
+1610604797388,7952,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,424540,1144,1,1,null,0,90234,160
+1610604825091,3977,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,165841,379,1,1,https://www.saksoft.com/application-services/,1488,0,0
+1610604869871,2104,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,128748,390,1,1,https://www.saksoft.com/information-management-services/,1479,0,160
+1610604893703,1871,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,129951,375,1,1,https://www.saksoft.com/testing-services/,1406,0,0
+1610613440908,9403,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,227945,358,1,1,null,0,1055,5660
+1610613441950,9403,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,227945,358,1,1,https://www.saksoft.com/,8547,0,5660
+1610613451469,8688,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,424552,1144,1,1,null,0,72106,185
+1610613482242,3237,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,165854,379,1,1,https://www.saksoft.com/application-services/,2646,0,0
+1610613513947,2732,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,128752,390,1,1,https://www.saksoft.com/information-management-services/,2239,0,185
+1610613529543,2719,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,129946,375,1,1,https://www.saksoft.com/testing-services/,2122,0,0
+1610614140852,8902,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,227968,358,1,1,null,0,570,5158
+1610614141420,8902,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,227968,358,1,1,https://www.saksoft.com/,7265,0,5158
+1610614150367,15091,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,424558,1144,1,1,null,0,52787,296
+1610614157647,2333,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,165852,379,1,1,https://www.saksoft.com/application-services/,1428,0,0
+1610614184073,2785,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,128767,390,1,1,https://www.saksoft.com/information-management-services/,1899,0,0
+1610614208273,9973,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,129939,375,1,1,https://www.saksoft.com/testing-services/,9243,0,296
+1610614974395,10324,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,227959,358,1,1,null,0,156,7332
+1610614974546,10324,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,227959,358,1,1,https://www.saksoft.com/,9139,0,7332
+1610614984895,10124,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,424518,1144,1,1,null,0,84650,339
+1610615007217,2331,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,165834,379,1,1,https://www.saksoft.com/application-services/,1463,0,0
+1610615058286,3598,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,128738,390,1,1,https://www.saksoft.com/information-management-services/,1655,0,339
+1610615075474,4195,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,129946,375,1,1,https://www.saksoft.com/testing-services/,2358,0,0
+1610634749742,15247,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,227967,358,1,1,null,0,378,5979
+1610634750115,15247,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,227967,358,1,1,https://www.saksoft.com/,9930,0,5979
+1610634765413,74320,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,424498,1144,1,1,null,0,87476,643
+1610634795798,16171,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,165829,379,1,1,https://www.saksoft.com/application-services/,1924,0,0
+1610634849873,11012,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,128758,390,1,1,https://www.saksoft.com/information-management-services/,3505,0,643
+1610634880073,47137,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,129911,375,1,1,https://www.saksoft.com/testing-services/,12003,0,0
+1611489870872,5658,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,227943,358,1,1,null,0,141,3877
+1611489871016,5658,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,227943,358,1,1,https://www.saksoft.com/,5365,0,3877
+1611489876706,9197,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,424539,1144,1,1,null,0,78098,161
+1611489893638,2912,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,165843,379,1,1,https://www.saksoft.com/application-services/,2059,0,0
+1611489949088,3102,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,128775,390,1,1,https://www.saksoft.com/information-management-services/,2425,0,161
+1611489960819,3183,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,129921,375,1,1,https://www.saksoft.com/testing-services/,2511,0,0
+1611490530455,7756,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,227975,358,1,1,null,0,413,4613
+1611490530872,7756,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,227975,358,1,1,https://www.saksoft.com/,7115,0,4613
+1611490538657,8135,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,424590,1144,1,1,null,0,82431,164
+1611490541511,1847,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,165841,379,1,1,https://www.saksoft.com/application-services/,1676,0,0
+1611490599963,3391,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,128793,390,1,1,https://www.saksoft.com/information-management-services/,3158,0,164
+1611490626325,2897,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,129956,375,1,1,https://www.saksoft.com/testing-services/,2389,0,0
+1611491518303,7217,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,227992,358,1,1,null,0,547,3961
+1611491518848,7217,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,227992,358,1,1,https://www.saksoft.com/,6231,0,3961
+1611491526111,7326,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,424591,1144,1,1,null,0,107308,190
+1611491557173,3260,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,165871,379,1,1,https://www.saksoft.com/application-services/,2529,0,0
+1611491616050,2696,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,128757,390,1,1,https://www.saksoft.com/information-management-services/,2411,0,190
+1611491639376,1370,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,129963,375,1,1,https://www.saksoft.com/testing-services/,1259,0,0
+1611491803227,5113,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,227935,358,1,1,null,0,140,2954
+1611491803377,5113,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,227935,358,1,1,https://www.saksoft.com/,4806,0,2954
+1611491808501,4890,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,424579,1144,1,1,null,0,61201,196
+1611491813371,1596,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,165849,379,1,1,https://www.saksoft.com/application-services/,1442,0,0
+1611491853212,1519,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,128790,390,1,1,https://www.saksoft.com/information-management-services/,1415,0,0
+1611491872816,1775,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,129940,375,1,1,https://www.saksoft.com/testing-services/,1504,0,196
+1611492235265,8228,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,227930,358,1,1,null,0,958,5846
+1611492236216,8228,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,227930,358,1,1,https://www.saksoft.com/,7861,0,5846
+1611492244488,13523,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,424597,1144,1,1,null,0,61189,149
+1611492255765,3166,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,165874,379,1,1,https://www.saksoft.com/application-services/,2487,0,0
+1611492295188,1899,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,128755,390,1,1,https://www.saksoft.com/information-management-services/,1801,0,0
+1611492310743,8458,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,129968,375,1,1,https://www.saksoft.com/testing-services/,8218,0,149
+1611492571920,8183,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,227960,358,1,1,null,0,321,4901
+1611492572250,8183,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,227960,358,1,1,https://www.saksoft.com/,7837,0,4901
+1611492580443,36423,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,424598,1144,1,1,null,0,57987,155
+1611492601364,14194,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,165878,379,1,1,https://www.saksoft.com/application-services/,13832,0,0
+1611492636770,20144,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,128751,390,1,1,https://www.saksoft.com/information-management-services/,19913,0,155
+1611492672769,2085,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,129969,375,1,1,https://www.saksoft.com/testing-services/,2000,0,0
+1656400778723,2435,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2216,358,1,1,null,0,111,2393
+1656400778833,2435,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2216,358,1,1,https://www.saksoft.com/,2432,0,2393
+1656400781274,158,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6648,1144,1,1,null,0,89207,59
+1656400817204,36,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2216,379,1,1,https://www.saksoft.com/application-services/,36,0,0
+1656400860792,88,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2216,390,1,1,https://www.saksoft.com/information-management-services/,88,0,59
+1656400870592,34,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2216,375,1,1,https://www.saksoft.com/testing-services/,34,0,0
+1656400960971,1197,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2272,358,1,1,null,0,82,1156
+1656400961052,1197,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2272,358,1,1,https://www.saksoft.com/,1195,0,1156
+1656400962255,195,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6704,1144,1,1,null,0,97115,81
+1656400992161,44,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2272,379,1,1,https://www.saksoft.com/application-services/,44,0,0
+1656401045204,113,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2216,390,1,1,https://www.saksoft.com/information-management-services/,113,0,81
+1656401059507,38,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2216,375,1,1,https://www.saksoft.com/testing-services/,38,0,0
+1656401109968,1118,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2216,358,1,1,null,0,74,1076
+1656401110041,1118,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2216,358,1,1,https://www.saksoft.com/,1116,0,1076
+1656401111165,418,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6704,1144,1,1,null,0,62354,198
+1656401121339,35,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2216,379,1,1,https://www.saksoft.com/application-services/,35,0,0
+1656401153362,51,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2216,390,1,1,https://www.saksoft.com/information-management-services/,51,0,0
+1656401173599,332,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2272,375,1,1,https://www.saksoft.com/testing-services/,332,0,198
+1656401430009,1333,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2216,358,1,1,null,0,99,1289
+1656401430107,1333,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2216,358,1,1,https://www.saksoft.com/,1330,0,1289
+1656401431447,173,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6648,1144,1,1,null,0,109626,60
+1656401467295,44,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2216,379,1,1,https://www.saksoft.com/application-services/,44,0,0
+1656401519275,89,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2216,390,1,1,https://www.saksoft.com/information-management-services/,89,0,60
+1656401541201,40,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2216,375,1,1,https://www.saksoft.com/testing-services/,40,0,0
+1656402420220,1140,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2272,358,1,1,null,0,78,1099
+1656402420297,1140,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2272,358,1,1,https://www.saksoft.com/,1137,0,1099
+1656402421443,174,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6704,1144,1,1,null,0,75673,61
+1656402446279,39,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2272,379,1,1,https://www.saksoft.com/application-services/,39,0,0
+1656402480787,93,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2216,390,1,1,https://www.saksoft.com/information-management-services/,92,0,61
+1656402497244,42,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2216,375,1,1,https://www.saksoft.com/testing-services/,42,0,0
+1656407763502,1342,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2272,358,1,1,null,0,80,1303
+1656407763581,1342,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2272,358,1,1,https://www.saksoft.com/,1340,0,1303
+1656407764928,229,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6816,1144,1,1,null,0,92124,74
+1656407783565,39,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2272,379,1,1,https://www.saksoft.com/application-services/,39,0,0
+1656407839089,120,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2272,390,1,1,https://www.saksoft.com/information-management-services/,120,0,74
+1656407857208,70,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2272,375,1,1,https://www.saksoft.com/testing-services/,70,0,0
+1656408590653,1117,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2216,358,1,1,null,0,73,1078
+1656408590725,1117,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2216,358,1,1,https://www.saksoft.com/,1115,0,1078
+1656408591848,157,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6760,1144,1,1,null,0,101716,55
+1656408627890,41,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2216,379,1,1,https://www.saksoft.com/application-services/,40,0,0
+1656408669914,82,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2272,390,1,1,https://www.saksoft.com/information-management-services/,81,0,55
+1656408693676,34,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2272,375,1,1,https://www.saksoft.com/testing-services/,34,0,0
+1656410056864,2101,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2272,358,1,1,null,0,80,1974
+1656410056943,2101,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2272,358,1,1,https://www.saksoft.com/,2099,0,1974
+1656410059050,546,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6816,1144,1,1,null,0,70391,58
+1656410078092,288,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2272,379,1,1,https://www.saksoft.com/application-services/,288,0,0
+1656410113425,172,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2272,390,1,1,https://www.saksoft.com/information-management-services/,172,0,0
+1656410129899,86,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2272,375,1,1,https://www.saksoft.com/testing-services/,86,0,58
+1656417955245,2148,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2272,358,1,1,null,0,99,2104
+1656417955343,2148,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2272,358,1,1,https://www.saksoft.com/,2144,0,2104
+1656417957498,175,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6816,1144,1,1,null,0,72186,60
+1656417982900,40,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2272,379,1,1,https://www.saksoft.com/application-services/,40,0,0
+1656418018102,89,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2272,390,1,1,https://www.saksoft.com/information-management-services/,89,0,60
+1656418029809,46,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2272,375,1,1,https://www.saksoft.com/testing-services/,46,0,0
+1656481799644,2294,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2272,358,1,1,null,0,98,2253
+1656481799741,2294,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2272,358,1,1,https://www.saksoft.com/,2291,0,2253
+1656481802040,166,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6816,1144,1,1,null,0,83712,59
+1656481833006,39,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2272,379,1,1,https://www.saksoft.com/application-services/,39,0,0
+1656481861563,88,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2272,390,1,1,https://www.saksoft.com/information-management-services/,87,0,59
+1656481885879,39,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2272,375,1,1,https://www.saksoft.com/testing-services/,39,0,0
+1656482355621,1242,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2336,358,1,1,null,0,77,1204
+1656482355696,1242,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2336,358,1,1,https://www.saksoft.com/,1239,0,1204
+1656482356943,19040,services,Non HTTP response code: java.net.SocketTimeoutException,"Number of samples in transaction : 3, number of failing samples : 1",Thread Group 1-1,,false,,7660,769,1,1,null,0,42953,0
+1656482358294,27,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2336,379,1,1,https://www.saksoft.com/application-services/,27,0,0
+1656482378814,41,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2336,390,1,1,https://www.saksoft.com/information-management-services/,41,0,0
+1656482399963,18972,https://www.saksoft.com/testing-services/,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Thread Group 1-1,text,false,,2988,0,1,1,https://www.saksoft.com/testing-services/,0,0,0
+1656488757626,1454,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2272,358,1,1,null,0,122,1408
+1656488757747,1454,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2272,358,1,1,https://www.saksoft.com/,1449,0,1408
+1656488759207,170,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6816,1144,1,1,null,0,80333,58
+1656488762341,35,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2272,379,1,1,https://www.saksoft.com/application-services/,35,0,0
+1656488818891,89,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2272,390,1,1,https://www.saksoft.com/information-management-services/,89,0,58
+1656488839617,46,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2272,375,1,1,https://www.saksoft.com/testing-services/,46,0,0
+1656489358511,1302,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2336,358,1,1,null,0,79,1263
+1656489358588,1302,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2336,358,1,1,https://www.saksoft.com/,1300,0,1263
+1656489359897,167,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6944,1144,1,1,null,0,78265,61
+1656489389491,38,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2336,379,1,1,https://www.saksoft.com/application-services/,38,0,0
+1656489415375,37,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2336,390,1,1,https://www.saksoft.com/information-management-services/,37,0,0
+1656489438208,92,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2272,375,1,1,https://www.saksoft.com/testing-services/,92,0,61
+1656491673276,1201,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2272,358,1,1,null,0,86,1138
+1656491673360,1201,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2272,358,1,1,https://www.saksoft.com/,1199,0,1138
+1656491674567,139,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6816,1144,1,1,null,0,46711,0
+1656491676146,30,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2272,379,1,1,https://www.saksoft.com/application-services/,30,0,0
+1656491710389,43,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2272,390,1,1,https://www.saksoft.com/information-management-services/,43,0,0
+1656491721349,66,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2272,375,1,1,https://www.saksoft.com/testing-services/,66,0,0
+1656491924152,1704,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2336,358,1,1,null,0,81,1564
+1656491924232,1704,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2336,358,1,1,https://www.saksoft.com/,1702,0,1564
+1656491925943,162,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7008,1144,1,1,null,0,72198,52
+1656491947649,45,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2336,379,1,1,https://www.saksoft.com/application-services/,45,0,0
+1656491974690,36,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2336,390,1,1,https://www.saksoft.com/information-management-services/,35,0,0
+1656491998221,81,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2336,375,1,1,https://www.saksoft.com/testing-services/,81,0,52
+1656492630715,1100,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2272,358,1,1,null,0,75,1059
+1656492630788,1100,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2272,358,1,1,https://www.saksoft.com/,1098,0,1059
+1656492631893,171,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6816,1144,1,1,null,0,64737,58
+1656492654467,44,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2272,379,1,1,https://www.saksoft.com/application-services/,44,0,0
+1656492678792,41,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2272,390,1,1,https://www.saksoft.com/information-management-services/,41,0,0
+1656492696708,86,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2272,375,1,1,https://www.saksoft.com/testing-services/,86,0,58
+1656493154162,2046,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2272,358,1,1,null,0,110,2002
+1656493154270,2046,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2272,358,1,1,https://www.saksoft.com/,2043,0,2002
+1656493156323,163,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6816,1144,1,1,null,0,65835,61
+1656493166433,41,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2272,379,1,1,https://www.saksoft.com/application-services/,40,0,0
+1656493207146,32,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2272,390,1,1,https://www.saksoft.com/information-management-services/,32,0,0
+1656493222229,90,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2272,375,1,1,https://www.saksoft.com/testing-services/,90,0,61
+1656493483450,1142,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2336,358,1,1,null,0,78,1102
+1656493483527,1142,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2336,358,1,1,https://www.saksoft.com/,1139,0,1102
+1656493484675,191,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6880,1144,1,1,null,0,101520,65
+1656493515450,48,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2336,379,1,1,https://www.saksoft.com/application-services/,48,0,0
+1656493567313,106,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2272,390,1,1,https://www.saksoft.com/information-management-services/,106,0,65
+1656493586330,37,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2272,375,1,1,https://www.saksoft.com/testing-services/,37,0,0
+1656493654349,1326,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2336,358,1,1,null,0,87,1282
+1656493654434,1326,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2336,358,1,1,https://www.saksoft.com/,1323,0,1282
+1656493655768,176,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6944,1144,1,1,null,0,60925,62
+1656493670274,43,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2336,379,1,1,https://www.saksoft.com/application-services/,43,0,0
+1656493703346,39,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2336,390,1,1,https://www.saksoft.com/information-management-services/,39,0,0
+1656493716767,94,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2272,375,1,1,https://www.saksoft.com/testing-services/,94,0,62
+1656494500052,1236,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2336,358,1,1,null,0,100,1196
+1656494500150,1236,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2336,358,1,1,https://www.saksoft.com/,1234,0,1196
+1656494501392,158,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7008,1144,1,1,null,0,77105,54
+1656494521740,37,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2336,379,1,1,https://www.saksoft.com/application-services/,37,0,0
+1656494568195,83,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2336,390,1,1,https://www.saksoft.com/information-management-services/,83,0,54
+1656494578600,38,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2336,375,1,1,https://www.saksoft.com/testing-services/,38,0,0
+1656495070017,1719,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2336,358,1,1,null,0,89,1672
+1656495070104,1719,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2336,358,1,1,https://www.saksoft.com/,1717,0,1672
+1656495071830,167,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7008,1144,1,1,null,0,92312,55
+1656495099762,41,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2336,379,1,1,https://www.saksoft.com/application-services/,41,0,0
+1656495149454,84,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2336,390,1,1,https://www.saksoft.com/information-management-services/,84,0,55
+1656495164263,42,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2336,375,1,1,https://www.saksoft.com/testing-services/,42,0,0
+1656496269031,2697,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2336,358,1,1,null,0,88,2558
+1656496269118,2697,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2336,358,1,1,https://www.saksoft.com/,2694,0,2558
+1656496271821,164,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7008,1144,1,1,null,0,98926,56
+1656496302588,45,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2336,379,1,1,https://www.saksoft.com/application-services/,45,0,0
+1656496352435,85,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2336,390,1,1,https://www.saksoft.com/information-management-services/,85,0,56
+1656496370874,34,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2336,375,1,1,https://www.saksoft.com/testing-services/,34,0,0
+1656496743245,1256,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2336,358,1,1,null,0,74,1161
+1656496743318,1256,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2336,358,1,1,https://www.saksoft.com/,1254,0,1161
+1656496744579,604,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7008,1144,1,1,null,0,73113,220
+1656496772841,308,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2336,379,1,1,https://www.saksoft.com/application-services/,308,0,0
+1656496799579,47,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2336,390,1,1,https://www.saksoft.com/information-management-services/,47,0,0
+1656496818041,249,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2336,375,1,1,https://www.saksoft.com/testing-services/,249,0,220
+1656506113207,1783,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2272,358,1,1,null,0,86,1739
+1656506113292,1783,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2272,358,1,1,https://www.saksoft.com/,1779,0,1739
+1656506115081,171,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6816,1144,1,1,null,0,67595,61
+1656506140061,40,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2272,379,1,1,https://www.saksoft.com/application-services/,40,0,0
+1656506164111,40,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2272,390,1,1,https://www.saksoft.com/information-management-services/,40,0,0
+1656506182755,91,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2272,375,1,1,https://www.saksoft.com/testing-services/,91,0,61
+1656509094050,1777,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2272,358,1,1,null,0,115,1732
+1656509094163,1777,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2272,358,1,1,https://www.saksoft.com/,1773,0,1732
+1656509095948,197,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6816,1144,1,1,null,0,75452,63
+1656509104845,57,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2272,379,1,1,https://www.saksoft.com/application-services/,57,0,0
+1656509148034,46,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2272,390,1,1,https://www.saksoft.com/information-management-services/,46,0,0
+1656509171504,94,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2272,375,1,1,https://www.saksoft.com/testing-services/,94,0,63
+1659506230536,2861,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2308,358,1,1,null,0,144,2796
+1659506230678,2861,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2308,358,1,1,https://www.saksoft.com/,2856,0,2796
+1659506233549,222,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6924,1144,1,1,null,0,98978,104
+1659506265366,46,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2308,379,1,1,https://www.saksoft.com/application-services/,46,0,0
+1659506314652,137,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2308,390,1,1,https://www.saksoft.com/information-management-services/,137,0,104
+1659506332710,39,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2308,375,1,1,https://www.saksoft.com/testing-services/,39,0,0
+1659507863985,1690,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2308,358,1,1,null,0,94,1644
+1659507864078,1690,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2308,358,1,1,https://www.saksoft.com/,1687,0,1644
+1659507865773,129,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6924,1144,1,1,null,0,48557,0
+1659507874133,38,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2308,379,1,1,https://www.saksoft.com/application-services/,38,0,0
+1659507899632,42,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2308,390,1,1,https://www.saksoft.com/information-management-services/,42,0,0
+1659507914410,49,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2308,375,1,1,https://www.saksoft.com/testing-services/,48,0,0
+1659509783326,1591,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2308,358,1,1,null,0,94,1551
+1659509783418,1591,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2308,358,1,1,https://www.saksoft.com/,1588,0,1551
+1659509785016,199,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6924,1144,1,1,null,0,64076,83
+1659509794191,45,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2308,379,1,1,https://www.saksoft.com/application-services/,45,0,0
+1659509835494,40,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2308,390,1,1,https://www.saksoft.com/information-management-services/,40,0,0
+1659509849177,114,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2308,375,1,1,https://www.saksoft.com/testing-services/,114,0,83
+1661814420187,5739,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2328,358,1,1,null,0,140,5690
+1661814420325,5739,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2328,358,1,1,https://www.saksoft.com/,5736,0,5690
+1661814426072,245,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6984,1144,1,1,null,0,61007,101
+1661814452594,62,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2328,379,1,1,https://www.saksoft.com/application-services/,62,0,0
+1661814477393,51,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2328,390,1,1,https://www.saksoft.com/information-management-services/,51,0,0
+1661814487191,132,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2328,375,1,1,https://www.saksoft.com/testing-services/,132,0,101
+1661814743682,3554,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2328,358,1,1,null,0,120,3508
+1661814743801,3554,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2328,358,1,1,https://www.saksoft.com/,3551,0,3508
+1661814747362,223,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6984,1144,1,1,null,0,81691,95
+1661814776629,56,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2328,379,1,1,https://www.saksoft.com/application-services/,55,0,0
+1661814811383,130,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2328,390,1,1,https://www.saksoft.com/information-management-services/,130,0,95
+1661814829240,37,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2328,375,1,1,https://www.saksoft.com/testing-services/,37,0,0
+1663057901104,3320,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2120,358,1,1,null,0,78,3281
+1663057901180,3320,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2120,358,1,1,https://www.saksoft.com/,3318,0,3281
+1663057904506,174,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6944,1144,1,1,null,0,81875,61
+1663057940199,43,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2120,379,1,1,https://www.saksoft.com/application-services/,43,0,0
+1663057974263,90,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2412,390,1,1,https://www.saksoft.com/information-management-services/,90,0,61
+1663057986515,41,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2412,375,1,1,https://www.saksoft.com/testing-services/,41,0,0
+1663062051070,3123,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2412,358,1,1,null,0,79,3022
+1663062051147,3123,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2412,358,1,1,https://www.saksoft.com/,3121,0,3022
+1663062054277,169,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7236,1144,1,1,null,0,60898,62
+1663062066352,43,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2412,379,1,1,https://www.saksoft.com/application-services/,43,0,0
+1663062094278,33,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2412,390,1,1,https://www.saksoft.com/information-management-services/,33,0,0
+1663062115251,93,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2412,375,1,1,https://www.saksoft.com/testing-services/,93,0,62
+1663062689183,2923,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2412,358,1,1,null,0,74,2879
+1663062689256,2923,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2412,358,1,1,https://www.saksoft.com/,2920,0,2879
+1663062692184,188,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7236,1144,1,1,null,0,75994,69
+1663062709933,41,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2412,379,1,1,https://www.saksoft.com/application-services/,41,0,0
+1663062754063,100,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2412,390,1,1,https://www.saksoft.com/information-management-services/,100,0,69
+1663062768319,47,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2412,375,1,1,https://www.saksoft.com/testing-services/,47,0,0
+1663065651277,4236,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2412,358,1,1,null,0,139,4193
+1663065651415,4236,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2412,358,1,1,https://www.saksoft.com/,4232,0,4193
+1663065655659,161,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7236,1144,1,1,null,0,74669,62
+1663065658254,30,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2412,379,1,1,https://www.saksoft.com/application-services/,30,0,0
+1663065713654,90,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2412,390,1,1,https://www.saksoft.com/information-management-services/,90,0,62
+1663065730449,41,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2412,375,1,1,https://www.saksoft.com/testing-services/,41,0,0
+1664278228257,11137,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2296,358,1,1,null,0,332,11075
+1664278228587,11137,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2296,358,1,1,https://www.saksoft.com/,11130,0,11075
+1664278239735,212,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6888,1144,1,1,null,0,107697,89
+1664278272170,48,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2296,379,1,1,https://www.saksoft.com/application-services/,48,0,0
+1664278327056,120,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2296,390,1,1,https://www.saksoft.com/information-management-services/,120,0,89
+1664278347600,44,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2296,375,1,1,https://www.saksoft.com/testing-services/,44,0,0
+1664278587406,6619,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2160,358,1,1,null,0,337,6558
+1664278587740,6619,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2160,358,1,1,https://www.saksoft.com/,6612,0,6558
+1664278594374,131,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6480,1144,1,1,null,0,52345,0
+1664278616755,44,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2160,379,1,1,https://www.saksoft.com/application-services/,44,0,0
+1664278636413,45,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2160,390,1,1,https://www.saksoft.com/information-management-services/,45,0,0
+1664278646810,42,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2160,375,1,1,https://www.saksoft.com/testing-services/,42,0,0
+1664278846333,4954,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2160,358,1,1,null,0,182,4904
+1664278846511,4954,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2160,358,1,1,https://www.saksoft.com/,4950,0,4904
+1664278851477,208,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6480,1144,1,1,null,0,65549,73
+1664278885145,54,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2160,379,1,1,https://www.saksoft.com/application-services/,54,0,0
+1664278906354,48,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2160,390,1,1,https://www.saksoft.com/information-management-services/,48,0,0
+1664278917128,106,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2160,375,1,1,https://www.saksoft.com/testing-services/,106,0,73
+1669190759275,3791,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2216,358,1,1,null,0,110,3753
+1669190759384,3791,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2216,358,1,1,https://www.saksoft.com/,3788,0,3753
+1669190763181,160,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6648,1144,1,1,null,0,70802,58
+1669190774012,36,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2216,379,1,1,https://www.saksoft.com/application-services/,36,0,0
+1669190819216,37,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2216,390,1,1,https://www.saksoft.com/information-management-services/,37,0,0
+1669190834058,87,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2216,375,1,1,https://www.saksoft.com/testing-services/,87,0,58
+1671779429023,6528,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2338,358,1,1,null,0,82,6483
+1671779429104,6528,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2338,358,1,1,https://www.saksoft.com/,6525,0,6483
+1671779435637,262,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7014,1144,1,1,null,0,61634,140
+1671779436175,36,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2338,379,1,1,https://www.saksoft.com/application-services/,36,0,0
+1671779485869,51,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2338,390,1,1,https://www.saksoft.com/information-management-services/,51,0,0
+1671779497358,175,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2338,375,1,1,https://www.saksoft.com/testing-services/,175,0,140
+1671780089269,6432,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2338,358,1,1,null,0,75,6388
+1671780089343,6432,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2338,358,1,1,https://www.saksoft.com/,6429,0,6388
+1671780095781,148,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7014,1144,1,1,null,0,46940,0
+1671780102119,50,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2338,379,1,1,https://www.saksoft.com/application-services/,50,0,0
+1671780123759,53,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2338,390,1,1,https://www.saksoft.com/information-management-services/,53,0,0
+1671780142824,45,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2338,375,1,1,https://www.saksoft.com/testing-services/,45,0,0
+1671780220762,6814,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2338,358,1,1,null,0,100,6771
+1671780220860,6814,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2338,358,1,1,https://www.saksoft.com/,6812,0,6771
+1671780227680,131,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7014,1144,1,1,null,0,38007,0
+1671780229222,37,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2338,379,1,1,https://www.saksoft.com/application-services/,37,0,0
+1671780254193,51,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2338,390,1,1,https://www.saksoft.com/information-management-services/,51,0,0
+1671780265775,43,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2338,375,1,1,https://www.saksoft.com/testing-services/,43,0,0
+1671780754591,6306,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2338,358,1,1,null,0,82,6263
+1671780754671,6306,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2338,358,1,1,https://www.saksoft.com/,6304,0,6263
+1671780760983,197,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7014,1144,1,1,null,0,85178,73
+1671780783226,42,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2338,379,1,1,https://www.saksoft.com/application-services/,42,0,0
+1671780822973,110,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2338,390,1,1,https://www.saksoft.com/information-management-services/,110,0,73
+1671780846314,45,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2338,375,1,1,https://www.saksoft.com/testing-services/,45,0,0
+1671781127072,6499,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2338,358,1,1,null,0,81,6422
+1671781127151,6499,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2338,358,1,1,https://www.saksoft.com/,6497,0,6422
+1671781133657,192,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7014,1144,1,1,null,0,81964,76
+1671781147925,44,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2338,379,1,1,https://www.saksoft.com/application-services/,44,0,0
+1671781199941,110,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2338,390,1,1,https://www.saksoft.com/information-management-services/,110,0,76
+1671781215776,38,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2338,375,1,1,https://www.saksoft.com/testing-services/,38,0,0
+1671782263984,6725,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2338,358,1,1,null,0,78,6680
+1671782264060,6725,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2338,358,1,1,https://www.saksoft.com/,6723,0,6680
+1671782270793,199,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7014,1144,1,1,null,0,76031,78
+1671782307017,39,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2338,379,1,1,https://www.saksoft.com/application-services/,39,0,0
+1671782326476,112,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2338,390,1,1,https://www.saksoft.com/information-management-services/,112,0,78
+1671782346976,48,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2338,375,1,1,https://www.saksoft.com/testing-services/,48,0,0
+1671783100188,6239,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2338,358,1,1,null,0,73,6194
+1671783100260,6239,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2338,358,1,1,https://www.saksoft.com/,6237,0,6194
+1671783106505,213,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7014,1144,1,1,null,0,70396,75
+1671783127293,51,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2338,379,1,1,https://www.saksoft.com/application-services/,50,0,0
+1671783163978,111,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2338,390,1,1,https://www.saksoft.com/information-management-services/,111,0,75
+1671783177063,51,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2338,375,1,1,https://www.saksoft.com/testing-services/,51,0,0
+1671783197942,6466,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2338,358,1,1,null,0,73,6421
+1671783198013,6466,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2338,358,1,1,https://www.saksoft.com/,6464,0,6421
+1671783204485,183,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7014,1144,1,1,null,0,57766,76
+1671783205631,35,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2338,379,1,1,https://www.saksoft.com/application-services/,35,0,0
+1671783245177,37,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2338,390,1,1,https://www.saksoft.com/information-management-services/,37,0,0
+1671783262324,111,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2338,375,1,1,https://www.saksoft.com/testing-services/,111,0,76
+1672040856476,7258,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2310,358,1,1,null,0,122,7217
+1672040856597,7258,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2310,358,1,1,https://www.saksoft.com/,7255,0,7217
+1672040863862,164,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6930,1144,1,1,null,0,85610,65
+1672040889437,31,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2310,379,1,1,https://www.saksoft.com/application-services/,31,0,0
+1672040931456,94,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2310,390,1,1,https://www.saksoft.com/information-management-services/,94,0,65
+1672040949599,39,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2310,375,1,1,https://www.saksoft.com/testing-services/,39,0,0
+1674812885033,10003,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2298,358,1,1,null,0,144,9961
+1674812885177,10003,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2298,358,1,1,https://www.saksoft.com/,10000,0,9961
+1674812895186,135,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6894,1144,1,1,null,0,44826,0
+1674812895290,31,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2298,379,1,1,https://www.saksoft.com/application-services/,31,0,0
+1674812924325,66,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2298,390,1,1,https://www.saksoft.com/information-management-services/,66,0,0
+1674812940109,38,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2298,375,1,1,https://www.saksoft.com/testing-services/,38,0,0
+1674813013310,8376,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2410,358,1,1,null,0,101,8341
+1674813013409,8376,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2410,358,1,1,https://www.saksoft.com/,8374,0,8341
+1674813021793,182,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7006,1144,1,1,null,0,73094,66
+1674813052892,42,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2410,379,1,1,https://www.saksoft.com/application-services/,42,0,0
+1674813077224,99,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2298,390,1,1,https://www.saksoft.com/information-management-services/,98,0,66
+1674813095028,41,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2298,375,1,1,https://www.saksoft.com/testing-services/,41,0,0
+1674813314346,8104,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2410,358,1,1,null,0,81,8069
+1674813314425,8104,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2410,358,1,1,https://www.saksoft.com/,8102,0,8069
+1674813322534,225,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7230,1144,1,1,null,0,83929,92
+1674813332176,42,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2410,379,1,1,https://www.saksoft.com/application-services/,42,0,0
+1674813388358,142,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2410,390,1,1,https://www.saksoft.com/information-management-services/,142,0,92
+1674813406648,41,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2410,375,1,1,https://www.saksoft.com/testing-services/,41,0,0
+1674813493816,7908,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2410,358,1,1,null,0,73,7873
+1674813493888,7908,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2410,358,1,1,https://www.saksoft.com/,7905,0,7873
+1674813501801,164,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7230,1144,1,1,null,0,103743,61
+1674813539839,36,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2410,379,1,1,https://www.saksoft.com/application-services/,36,0,0
+1674813583978,89,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2410,390,1,1,https://www.saksoft.com/information-management-services/,89,0,61
+1674813605670,39,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2410,375,1,1,https://www.saksoft.com/testing-services/,39,0,0
+1675064498592,7973,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2162,358,1,1,null,0,78,7935
+1675064498669,7973,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2162,358,1,1,https://www.saksoft.com/,7970,0,7935
+1675064506648,169,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6486,1144,1,1,null,0,76033,60
+1675064513945,37,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2162,379,1,1,https://www.saksoft.com/application-services/,37,0,0
+1675064563391,89,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2162,390,1,1,https://www.saksoft.com/information-management-services/,89,0,60
+1675064582806,43,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2162,375,1,1,https://www.saksoft.com/testing-services/,43,0,0
+1675064758756,7978,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2162,358,1,1,null,0,85,7936
+1675064758840,7978,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2162,358,1,1,https://www.saksoft.com/,7975,0,7936
+1675064766826,118,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6486,1144,1,1,null,0,51296,0
+1675064771480,39,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2162,379,1,1,https://www.saksoft.com/application-services/,39,0,0
+1675064809825,34,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2162,390,1,1,https://www.saksoft.com/information-management-services/,33,0,0
+1675064818195,45,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2162,375,1,1,https://www.saksoft.com/testing-services/,45,0,0
+1675072219020,9863,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2310,358,1,1,null,0,107,9823
+1675072219125,9863,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2310,358,1,1,https://www.saksoft.com/,9861,0,9823
+1675072228995,278,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6782,1144,1,1,null,0,66507,150
+1675072238036,47,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2310,379,1,1,https://www.saksoft.com/application-services/,47,0,0
+1675072273399,42,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2310,390,1,1,https://www.saksoft.com/information-management-services/,42,0,0
+1675072295592,189,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2162,375,1,1,https://www.saksoft.com/testing-services/,189,0,150
+1675227966377,7694,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2182,358,1,1,null,0,75,7656
+1675227966451,7694,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2182,358,1,1,https://www.saksoft.com/,7691,0,7656
+1675227974148,163,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6546,1144,1,1,null,0,91078,58
+1675227998149,40,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2182,379,1,1,https://www.saksoft.com/application-services/,40,0,0
+1675228053878,85,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2182,390,1,1,https://www.saksoft.com/information-management-services/,85,0,58
+1675228065323,38,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2182,375,1,1,https://www.saksoft.com/testing-services/,38,0,0
+1675228570391,7459,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2342,358,1,1,null,0,62,7420
+1675228570452,7459,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2342,358,1,1,https://www.saksoft.com/,7457,0,7420
+1675228577917,105,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7026,1144,1,1,null,0,51980,0
+1675228578413,33,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2342,379,1,1,https://www.saksoft.com/application-services/,33,0,0
+1675228615894,35,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2342,390,1,1,https://www.saksoft.com/information-management-services/,34,0,0
+1675228629967,37,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2342,375,1,1,https://www.saksoft.com/testing-services/,37,0,0
+1675228982839,8043,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2182,358,1,1,null,0,64,8005
+1675228982902,8043,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2182,358,1,1,https://www.saksoft.com/,8040,0,8005
+1675228990951,172,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6546,1144,1,1,null,0,91950,59
+1675229013837,47,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2182,379,1,1,https://www.saksoft.com/application-services/,47,0,0
+1675229065542,85,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2182,390,1,1,https://www.saksoft.com/information-management-services/,85,0,59
+1675229083033,40,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2182,375,1,1,https://www.saksoft.com/testing-services/,40,0,0
+1675230173101,7675,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2182,358,1,1,null,0,70,7640
+1675230173170,7675,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2182,358,1,1,https://www.saksoft.com/,7673,0,7640
+1675230180850,155,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6546,1144,1,1,null,0,92240,58
+1675230207400,34,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2182,379,1,1,https://www.saksoft.com/application-services/,34,0,0
+1675230251412,87,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2182,390,1,1,https://www.saksoft.com/information-management-services/,86,0,58
+1675230273211,34,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2182,375,1,1,https://www.saksoft.com/testing-services/,34,0,0
+1675233373066,11304,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2182,358,1,1,null,0,112,11265
+1675233373177,11304,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2182,358,1,1,https://www.saksoft.com/,11302,0,11265
+1675233384486,157,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6546,1144,1,1,null,0,64441,58
+1675233416856,43,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2182,379,1,1,https://www.saksoft.com/application-services/,43,0,0
+1675233439443,84,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2182,390,1,1,https://www.saksoft.com/information-management-services/,84,0,58
+1675233449055,30,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2182,375,1,1,https://www.saksoft.com/testing-services/,30,0,0
+1676375432076,12188,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2410,358,1,1,null,0,65,11557
+1676375432139,12188,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2410,358,1,1,https://www.saksoft.com/,12185,0,11557
+1676375444333,7810,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7230,1144,1,1,null,0,74234,4041
+1676375457550,689,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2410,379,1,1,https://www.saksoft.com/application-services/,689,0,0
+1676375504132,5643,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2410,390,1,1,https://www.saksoft.com/information-management-services/,5643,0,4041
+1676375524902,1478,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2410,375,1,1,https://www.saksoft.com/testing-services/,1477,0,0
+1676388575829,7588,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2358,358,1,1,null,0,93,7541
+1676388575921,7588,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2358,358,1,1,https://www.saksoft.com/,7583,0,7541
+1676388583515,207,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7074,1144,1,1,null,0,64212,86
+1676388585580,37,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2358,379,1,1,https://www.saksoft.com/application-services/,37,0,0
+1676388634284,49,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2358,390,1,1,https://www.saksoft.com/information-management-services/,49,0,0
+1676388647812,121,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2358,375,1,1,https://www.saksoft.com/testing-services/,121,0,86
+1676389162083,6423,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2358,358,1,1,null,0,64,6368
+1676389162145,6423,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2358,358,1,1,https://www.saksoft.com/,6421,0,6368
+1676389168574,212,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7074,1144,1,1,null,0,54876,75
+1676389176511,56,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2358,379,1,1,https://www.saksoft.com/application-services/,56,0,0
+1676389207329,39,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2358,390,1,1,https://www.saksoft.com/information-management-services/,39,0,0
+1676389223544,117,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2358,375,1,1,https://www.saksoft.com/testing-services/,117,0,75
+1676390084880,7778,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2410,358,1,1,null,0,68,7736
+1676390084946,7778,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2410,358,1,1,https://www.saksoft.com/,7776,0,7736
+1676390092729,255,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7230,1144,1,1,null,0,60717,84
+1676390113385,52,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2410,379,1,1,https://www.saksoft.com/application-services/,52,0,0
+1676390144882,79,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2410,390,1,1,https://www.saksoft.com/information-management-services/,79,0,0
+1676390153577,124,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2410,375,1,1,https://www.saksoft.com/testing-services/,124,0,84
+1676393747500,8251,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2358,358,1,1,null,0,69,8209
+1676393747568,8251,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2358,358,1,1,https://www.saksoft.com/,8248,0,8209
+1676393755826,219,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7074,1144,1,1,null,0,99614,84
+1676393791139,53,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2358,379,1,1,https://www.saksoft.com/application-services/,53,0,0
+1676393837397,123,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2358,390,1,1,https://www.saksoft.com/information-management-services/,123,0,84
+1676393855616,43,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2358,375,1,1,https://www.saksoft.com/testing-services/,43,0,0
+1677051894683,7087,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2390,358,1,1,null,0,78,7048
+1677051894760,7087,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2390,358,1,1,https://www.saksoft.com/,7084,0,7048
+1677051901850,160,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7170,1144,1,1,null,0,76964,61
+1677051932180,41,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2390,379,1,1,https://www.saksoft.com/application-services/,41,0,0
+1677051967655,88,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2390,390,1,1,https://www.saksoft.com/information-management-services/,88,0,61
+1677051978944,31,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2390,375,1,1,https://www.saksoft.com/testing-services/,31,0,0
+1677052446746,6392,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2390,358,1,1,null,0,63,6354
+1677052446808,6392,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2390,358,1,1,https://www.saksoft.com/,6390,0,6354
+1677052453204,169,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7170,1144,1,1,null,0,84915,60
+1677052465239,46,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2390,379,1,1,https://www.saksoft.com/application-services/,46,0,0
+1677052519033,88,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2390,390,1,1,https://www.saksoft.com/information-management-services/,87,0,60
+1677052538254,35,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2390,375,1,1,https://www.saksoft.com/testing-services/,35,0,0
+1677052806480,7643,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2390,358,1,1,null,0,73,7604
+1677052806552,7643,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2390,358,1,1,https://www.saksoft.com/,7641,0,7604
+1677052814200,169,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7170,1144,1,1,null,0,68638,59
+1677052822498,40,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2390,379,1,1,https://www.saksoft.com/application-services/,40,0,0
+1677052865054,42,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2390,390,1,1,https://www.saksoft.com/information-management-services/,41,0,0
+1677052882918,87,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2390,375,1,1,https://www.saksoft.com/testing-services/,87,0,59
+1677054292624,7317,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2390,358,1,1,null,0,73,7281
+1677054292696,7317,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2390,358,1,1,https://www.saksoft.com/,7314,0,7281
+1677054300017,106,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7170,1144,1,1,null,0,38600,0
+1677054301111,30,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2390,379,1,1,https://www.saksoft.com/application-services/,30,0,0
+1677054324604,34,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2390,390,1,1,https://www.saksoft.com/information-management-services/,34,0,0
+1677054338681,42,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2390,375,1,1,https://www.saksoft.com/testing-services/,42,0,0
+1677056469580,6683,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2390,358,1,1,null,0,63,6645
+1677056469642,6683,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2390,358,1,1,https://www.saksoft.com/,6681,0,6645
+1677056476329,166,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7170,1144,1,1,null,0,54856,61
+1677056492876,34,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2390,379,1,1,https://www.saksoft.com/application-services/,34,0,0
+1677056519066,43,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2390,390,1,1,https://www.saksoft.com/information-management-services/,43,0,0
+1677056531262,89,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2390,375,1,1,https://www.saksoft.com/testing-services/,89,0,61
+1677062005781,10268,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2390,358,1,1,null,0,113,10225
+1677062005892,10268,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2390,358,1,1,https://www.saksoft.com/,10265,0,10225
+1677062016167,165,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7170,1144,1,1,null,0,86859,61
+1677062047922,31,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2390,379,1,1,https://www.saksoft.com/application-services/,31,0,0
+1677062094908,95,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2390,390,1,1,https://www.saksoft.com/information-management-services/,95,0,61
+1677062103152,39,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2390,375,1,1,https://www.saksoft.com/testing-services/,39,0,0
+1677714022613,11277,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2410,358,1,1,null,0,193,11125
+1677714022803,11277,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2410,358,1,1,https://www.saksoft.com/,11274,0,11125
+1677714034088,582,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7230,1144,1,1,null,0,53970,267
+1677714036445,131,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2410,379,1,1,https://www.saksoft.com/application-services/,131,0,0
+1677714065552,107,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2410,390,1,1,https://www.saksoft.com/information-management-services/,107,0,0
+1677714088295,344,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2410,375,1,1,https://www.saksoft.com/testing-services/,344,0,267
+1677714710844,47201,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2194,358,1,1,null,0,128,46812
+1677714710969,47201,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2194,358,1,1,https://www.saksoft.com/,47196,0,46812
+1677714758181,197449,services,Non HTTP response code: java.net.SocketException,"Number of samples in transaction : 3, number of failing samples : 2",Thread Group 1-1,,false,,7992,375,1,1,null,0,74030,196669
+1677714774794,5,https://www.saksoft.com/application-services/,Non HTTP response code: java.net.SocketException,Non HTTP response message: Network is unreachable: connect,Thread Group 1-1,text,false,,2574,0,1,1,https://www.saksoft.com/application-services/,0,0,5
+1677714820400,193556,https://www.saksoft.com/information-management-services/,Non HTTP response code: org.apache.http.conn.ConnectTimeoutException,Non HTTP response message: Connect to www.saksoft.com:443 [www.saksoft.com/192.124.249.157] failed: Read timed out,Thread Group 1-1,text,false,,3224,0,1,1,https://www.saksoft.com/information-management-services/,0,0,193556
+1677715025772,3888,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2194,375,1,1,https://www.saksoft.com/testing-services/,3888,0,3108
+1677715141016,175393,launch,Non HTTP response code: org.apache.http.conn.ConnectTimeoutException,"Number of samples in transaction : 1, number of failing samples : 1",Thread Group 1-1,,false,,3224,0,1,1,null,0,89,175393
+1677715141102,175393,https://www.saksoft.com/,Non HTTP response code: org.apache.http.conn.ConnectTimeoutException,Non HTTP response message: Connect to www.saksoft.com:443 [www.saksoft.com/192.124.249.157] failed: Read timed out,Thread Group 1-1,text,false,,3224,0,1,1,https://www.saksoft.com/,0,0,175393
+1677715316503,29253,services,Non HTTP response code: java.net.SocketException,"Number of samples in transaction : 3, number of failing samples : 1",Thread Group 1-1,,false,,7208,765,1,1,null,0,95424,28543
+1677715350905,21026,https://www.saksoft.com/application-services/,Non HTTP response code: java.net.SocketException,Non HTTP response message: Connection reset,Thread Group 1-1,text,false,,2820,0,1,1,https://www.saksoft.com/application-services/,0,0,21026
+1677715410018,7629,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2194,390,1,1,https://www.saksoft.com/information-management-services/,7627,0,7517
+1677715440582,598,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2194,375,1,1,https://www.saksoft.com/testing-services/,597,0,0
+1678425731379,6644,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2486,358,1,1,null,0,65,6598
+1678425731443,6644,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2486,358,1,1,https://www.saksoft.com/,6641,0,6598
+1678425738093,191,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7458,1144,1,1,null,0,70006,72
+1678425747448,51,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2486,379,1,1,https://www.saksoft.com/application-services/,50,0,0
+1678425792851,100,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2486,390,1,1,https://www.saksoft.com/information-management-services/,100,0,72
+1678425808250,40,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2486,375,1,1,https://www.saksoft.com/testing-services/,40,0,0
+1678430137070,8967,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2486,358,1,1,null,0,80,8928
+1678430137149,8967,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2486,358,1,1,https://www.saksoft.com/,8964,0,8928
+1678430146122,177,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,7458,1144,1,1,null,0,88926,74
+1678430167669,36,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2486,379,1,1,https://www.saksoft.com/application-services/,35,0,0
+1678430214510,104,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2486,390,1,1,https://www.saksoft.com/information-management-services/,104,0,74
+1678430235187,37,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2486,375,1,1,https://www.saksoft.com/testing-services/,37,0,0
+1678772862202,7838,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2326,358,1,1,null,0,68,7792
+1678772862268,7838,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2326,358,1,1,https://www.saksoft.com/,7836,0,7792
+1678772870112,184,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6978,1144,1,1,null,0,54844,75
+1678772878695,45,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2326,379,1,1,https://www.saksoft.com/application-services/,45,0,0
+1678772916263,34,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2326,390,1,1,https://www.saksoft.com/information-management-services/,34,0,0
+1678772925035,105,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2326,375,1,1,https://www.saksoft.com/testing-services/,105,0,75
+1678775571783,8739,launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2326,358,1,1,null,0,68,8700
+1678775571850,8739,https://www.saksoft.com/,200,OK,Thread Group 1-1,text,true,,2326,358,1,1,https://www.saksoft.com/,8737,0,8700
+1678775580594,184,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,6978,1144,1,1,null,0,86985,66
+1678775618099,35,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,2326,379,1,1,https://www.saksoft.com/application-services/,35,0,0
+1678775655936,97,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,2326,390,1,1,https://www.saksoft.com/information-management-services/,97,0,66
+1678775667710,52,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,2326,375,1,1,https://www.saksoft.com/testing-services/,52,0,0

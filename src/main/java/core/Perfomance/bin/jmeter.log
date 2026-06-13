@@ -1,0 +1,48 @@
+2022-11-09 14:24:20,242 INFO o.a.j.u.JMeterUtils: Setting Locale to en_IN
+2022-11-09 14:24:20,279 INFO o.a.j.JMeter: Loading user properties from: user.properties
+2022-11-09 14:24:20,280 INFO o.a.j.JMeter: Loading system properties from: system.properties
+2022-11-09 14:24:20,285 INFO o.a.j.JMeter: Copyright (c) 1998-2020 The Apache Software Foundation
+2022-11-09 14:24:20,286 INFO o.a.j.JMeter: Version 5.3
+2022-11-09 14:24:20,286 INFO o.a.j.JMeter: java.version=14.0.2
+2022-11-09 14:24:20,288 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2022-11-09 14:24:20,288 INFO o.a.j.JMeter: os.name=Windows 10
+2022-11-09 14:24:20,288 INFO o.a.j.JMeter: os.arch=amd64
+2022-11-09 14:24:20,289 INFO o.a.j.JMeter: os.version=10.0
+2022-11-09 14:24:20,289 INFO o.a.j.JMeter: file.encoding=Cp1252
+2022-11-09 14:24:20,289 INFO o.a.j.JMeter: java.awt.headless=null
+2022-11-09 14:24:20,289 INFO o.a.j.JMeter: Max memory     =4234149888
+2022-11-09 14:24:20,291 INFO o.a.j.JMeter: Available Processors =8
+2022-11-09 14:24:20,308 INFO o.a.j.JMeter: Default Locale=English (India)
+2022-11-09 14:24:20,308 INFO o.a.j.JMeter: JMeter  Locale=English (India)
+2022-11-09 14:24:20,309 INFO o.a.j.JMeter: JMeterHome=C:\Users\ashwanis\IdeaProjects\360Logica\src\main\java\core\Perfomance
+2022-11-09 14:24:20,309 INFO o.a.j.JMeter: user.dir  =C:\Users\ashwanis\IdeaProjects\360Logica\src\main\java\core\Perfomance\bin
+2022-11-09 14:24:20,310 INFO o.a.j.JMeter: PWD       =C:\Users\ashwanis\IdeaProjects\360Logica\src\main\java\core\Perfomance\bin
+2022-11-09 14:24:20,312 INFO o.a.j.JMeter: IP: 10.148.0.101 Name: 360NDCLP204 FullName: 360NDCLP204.360logica.com
+2022-11-09 14:24:20,422 INFO o.a.j.JMeter: Setting LAF to: com.github.weisj.darklaf.DarkLaf:com.github.weisj.darklaf.theme.DarculaTheme
+2022-11-09 14:24:20,695 INFO o.a.j.JMeter: Loaded icon properties from org/apache/jmeter/images/icon.properties
+2022-11-09 14:24:57,437 INFO o.a.j.s.FileServer: Default base='C:\Users\ashwanis\IdeaProjects\360Logica\src\main\java\core\Perfomance\bin'
+2022-11-09 14:24:57,438 INFO o.a.j.s.FileServer: Set new base='C:\Users\ashwanis\OneDrive - 360 Logica Software Testing Company\Desktop'
+2022-11-09 14:24:57,621 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2022-11-09 14:24:57,639 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2022-11-09 14:24:57,641 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2022-11-09 14:24:57,659 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2022-11-09 14:24:57,661 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2022-11-09 14:24:57,661 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2022-11-09 14:24:57,663 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2022-11-09 14:24:57,663 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2022-11-09 14:24:57,911 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2022-11-09 14:24:57,938 INFO o.a.j.e.StandardJMeterEngine: No enabled thread groups found
+2022-11-09 14:24:57,938 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2022-11-09 14:24:57,939 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)
+2022-11-09 14:25:00,637 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2022-11-09 14:25:00,638 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2022-11-09 14:25:00,639 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2022-11-09 14:25:00,679 INFO o.a.j.e.StandardJMeterEngine: No enabled thread groups found
+2022-11-09 14:25:00,679 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2022-11-09 14:25:00,679 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)
+2022-11-09 14:25:02,767 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2022-11-09 14:25:02,768 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2022-11-09 14:25:02,768 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2022-11-09 14:25:02,808 INFO o.a.j.e.StandardJMeterEngine: No enabled thread groups found
+2022-11-09 14:25:02,808 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2022-11-09 14:25:02,809 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)

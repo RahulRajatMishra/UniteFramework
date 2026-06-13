@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<locators>
+    <HDFC>
+        <mobileField>css=input#phonenumber</mobileField>
+        <buttonXpath>//div[text()='{BUTTON_TEXT}']</buttonXpath>
+        <cookieCross>css=div.hdfc-page div[style*='cross.svg']</cookieCross>
+        <otpField>//input[@type='tel']</otpField>
+        <addCard>css=div[style*='Add_bottomIcon.svg']</addCard>
+        <ddField>css=input[placeholder='DD']</ddField>
+        <mmField>css=input[placeholder='MM']</mmField>
+        <yearField>css=input[placeholder='YYYY']</yearField>
+    </HDFC>
+</locators>

@@ -1,0 +1,154 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<!--Before Suite  STCM-->
+
+<suite thread-count="1" data-provider-thread-count="1"  verbose="1" name="Unified Test" annotations="JDK">
+<!--Before Test-->
+    <listeners>
+        <listener class-name="Listeners.TestListener"/>
+        <listener class-name="Listeners.AnnotationTransformer"/>
+    </listeners>
+    <test name="TDD- API" junit="false" preserve-order="true">
+        <groups>
+            <run>
+                <include name = "api" />
+            </run>
+        </groups>
+        <classes>
+            <!--Before Class-->
+            <class name="testScript.Sample">
+                <methods>
+                    <include name="Employee_API_test"></include>
+                    <include name="Employee_API_test2"></include>
+                </methods>
+
+            </class>
+            <!--After Class-->
+        </classes>
+    </test>
+<!--    <test name="TDD- API- SOAP" junit="false" preserve-order="true">-->
+<!--        <groups>-->
+<!--            <run>-->
+<!--                <include name = "api" />-->
+<!--            </run>-->
+<!--        </groups>-->
+<!--        <classes>-->
+<!--            &lt;!&ndash;Before Class&ndash;&gt;-->
+<!--            <class name="testScript.Sample">-->
+<!--                <methods>-->
+<!--                    <include name="Calculator_API_test"></include>-->
+<!--                    <include name="Calculator_API_testNegative"></include>-->
+<!--                </methods>-->
+
+<!--            </class>-->
+<!--            &lt;!&ndash;After Class&ndash;&gt;-->
+<!--        </classes>-->
+<!--    </test>-->
+
+    <test name="TDD- WEB - FireFox" junit="false" preserve-order="true">
+        <parameter name = "Browser" value="FireFox"/>
+        <parameter name = "Proxy" value="true"/>
+        <groups>
+            <run>
+                <include name = "web" />
+            </run>
+        </groups>
+
+        <classes>
+            <!--Before Class-->
+            <class name="testScript.Sample">
+                <methods>
+                    <include name="Search_Functionality_withAccessibility"></include>
+                    <include name="Search_Functionality_WithSecurity"></include>
+                </methods>
+
+            </class>
+            <!--After Class-->
+        </classes>
+    </test>
+
+    <test name="TDD- WEB - Chrome" junit="false" preserve-order="true">
+        <parameter name = "Browser" value="chrome"/>
+        <parameter name = "Proxy" value="true"/>
+        <groups>
+            <run>
+                <include name = "web" />
+            </run>
+        </groups>
+
+        <classes>
+            <!--Before Class-->
+            <class name="testScript.Sample">
+                <methods>
+                   <include name="Search_Functionality_WithSecurity"></include>
+                </methods>
+
+            </class>
+            <!--After Class-->
+        </classes>
+    </test>
+
+    <test name="TDD- MOBILE" junit="false" preserve-order="true">
+        <parameter name = "Mapp" value="wikipedia-2-7-50406-huawei-2022-06-14.apk"/>
+        <parameter name = "appActivity" value="org.wikipedia.main.MainActivity"/>
+        <parameter name = "appPackage" value="org.wikipedia.alpha"/>
+        <parameter name = "device" value="10.148.0.123:5555"/>
+        <parameter name = "version" value="12"/>
+        <parameter name = "Automator" value="UiAutomator2"/>
+        <parameter name = "Browser" value="chrome"/>
+        <parameter name = "Proxy" value="false"/>
+        <groups>
+            <run>
+                <include name = "mobile" />
+            </run>
+        </groups>
+        <classes>
+            <!--Before Class-->
+            <class name="testScript.Sample">
+                <methods>
+                    <include name="Wiki"></include>
+                </methods>
+            </class>
+            <!--After Class-->
+        </classes>
+    </test>
+    <test name="TDD- DESKTOP" junit="false" preserve-order="true">
+        <parameter name = "App" value="Microsoft.WindowsCalculator_8wekyb3d8bbwe!App"/>
+        <groups>
+            <run>
+                <include name = "desktop" />
+            </run>
+        </groups>
+        <classes>
+            <!--Before Class-->
+            <class name="testScript.Sample">
+                <methods>
+                    <include name="Calculator"></include>
+                </methods>
+
+            </class>
+            <!--After Class-->
+        </classes>
+    </test>
+    <test name="TDD- Performance" junit="false" preserve-order="true">
+        <groups>
+            <run>
+                <include name = "performance" />
+            </run>
+        </groups>
+        <classes>
+            <!--Before Class-->
+            <class name="testScript.Sample">
+                <methods>
+                    <include name="performance"></include>
+
+                </methods>
+
+            </class>
+            <!--After Class-->
+        </classes>
+    </test>
+<!--    After Class-->
+</suite>
+
+<!--After Suite-->
+

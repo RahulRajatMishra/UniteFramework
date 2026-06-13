@@ -1,0 +1,643 @@
+<xs:schema targetNamespace="http://wag.btireland.ie/WAG_WS/"
+	xmlns:xs="http://www.w3.org/2001/XMLSchema"
+	xmlns:schema="http://wag.btireland.ie/WAG_WS/" xmlns:tns="http://wag.btireland.ie/WAG_WS/"
+            elementFormDefault="qualified">
+<xs:import namespace="http://schemas.xmlsoap.org/soap/envelope/"
+                schemaLocation="http://schemas.xmlsoap.org/soap/envelope/"/>
+<xs:include schemaLocation="../xsd/WSA_NotificationSchema.xsd"/>      
+<xs:complexType name="PFIBORDERTYPE">
+	<xs:sequence>
+		<xs:element name="HEADER" minOccurs="1" maxOccurs="1">
+			<xs:complexType>
+				<xs:sequence>
+					<xs:element name="DATA_CONTRACT_NAME" minOccurs="1" maxOccurs="1">
+						<xs:simpleType>
+							<xs:restriction base="xs:string">
+								<xs:maxLength value="30"/>
+								<xs:enumeration value="WAG">
+									<xs:annotation>
+										<xs:documentation>Wholesale_Access_Gateway</xs:documentation>
+									</xs:annotation>
+								</xs:enumeration>
+							</xs:restriction>
+						</xs:simpleType>
+					</xs:element>
+					<xs:element name="ORIGINATOR_CODE" minOccurs="1" maxOccurs="1">
+						<xs:simpleType>
+							<xs:restriction base="xs:string">
+								<xs:maxLength value="5"/>
+								<xs:enumeration value="EXT"/>
+							</xs:restriction>
+						</xs:simpleType>
+					</xs:element>
+					<xs:element name="TRANSACTION_ID" minOccurs="1" maxOccurs="1">
+						<xs:simpleType>
+							<xs:restriction base="xs:integer">
+								<xs:totalDigits value="20"/>
+							</xs:restriction>
+						</xs:simpleType>
+					</xs:element>
+					<xs:element name="DATE_TIME_STAMP" minOccurs="1" maxOccurs="1">
+						<xs:simpleType>
+							<xs:restriction base="xs:string">
+								<xs:maxLength value="19"/>
+							</xs:restriction>
+						</xs:simpleType>
+					</xs:element>
+				</xs:sequence>
+			</xs:complexType>
+		</xs:element>
+		<xs:element name="ORDER_DATA" minOccurs="1" maxOccurs="1">
+			<xs:complexType>
+				<xs:sequence>
+					<xs:element name="OPERATOR_DETAILS" minOccurs="1" maxOccurs="1">
+						<xs:complexType>
+							<xs:sequence>
+								<xs:element name="NAME" minOccurs="1" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:maxLength value="30"/>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+								<xs:element name="CODE" minOccurs="1" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:maxLength value="5"/>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+								<xs:element name="PORT_ROUTING_PREFIX" minOccurs="0" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:maxLength value="7"/>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+							</xs:sequence>
+						</xs:complexType>
+					</xs:element>
+					<xs:element name="ORDER_DETAILS" minOccurs="1" maxOccurs="1">
+						<xs:complexType>
+							<xs:sequence>
+								<xs:element name="ORDER_NUMBER" minOccurs="1" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:minLength value="1"/>
+											<xs:maxLength value="32"/>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+								<xs:element name="TYPE" minOccurs="1" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:maxLength value="4"/>
+											<xs:enumeration value="PFIB">
+												<xs:annotation>
+													<xs:documentation>Provide Fibre</xs:documentation>
+												</xs:annotation>
+											</xs:enumeration>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+								<xs:element name="APPLICATION_DATE" minOccurs="1" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:minLength value="1"/>
+											<xs:maxLength value="10"/>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+								<xs:element name="REQUIRED_DATE" minOccurs="0" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:minLength value="1"/>
+											<xs:maxLength value="10"/>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+								<xs:element name="REQUIRED_SCHEDULE" minOccurs="0" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:maxLength value="7"/>
+											<xs:enumeration value="E"/>
+											<xs:enumeration value="E-AM"/>
+											<xs:enumeration value="E-PM"/>
+											<xs:enumeration value="E-AD">
+												<xs:annotation>
+													<xs:documentation>Earliest-All Day</xs:documentation>
+												</xs:annotation>
+											</xs:enumeration>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+								<xs:element name="REQUIRED_OPTION" minOccurs="0" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:maxLength value="10"/>
+											<xs:enumeration value="S"/>
+											<xs:enumeration value="I-EV"/>
+											<xs:enumeration value="I-SAT"/>
+											<xs:enumeration value="I-EV-SAT"/>
+											<xs:enumeration value="P-EV"/>
+											<xs:enumeration value="P-SAT"/>
+											<xs:enumeration value="P-EV-SAT"/>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+								<xs:element name="SLOT_ID" minOccurs="0" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+										    <xs:maxLength value="50"/>
+											<xs:pattern value="[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}" />
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+								<xs:element name="APPOINTMENT_ID" minOccurs="0" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+										    <xs:maxLength value="50"/>
+											<xs:pattern value="[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}" />
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+								<xs:element name="INSITU_SITE_VISIT" minOccurs="0" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:maxLength value="1"/>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+								<xs:element name="ACCOUNT_OPTION" minOccurs="1" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:maxLength value="2"/>
+											<xs:enumeration value="NA"/>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+							</xs:sequence>
+						</xs:complexType>
+					</xs:element>
+					<xs:element name="CUSTOMER_DETAILS" minOccurs="0" maxOccurs="1">
+						<xs:complexType>
+							<xs:sequence>
+								<xs:element name="ACCOUNT_NUMBER" minOccurs="0" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:minLength value="1"/>
+											<xs:maxLength value="20"/>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+								<xs:element name="EXTERNAL_ACCOUNT" minOccurs="0" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:minLength value="1"/>
+											<xs:maxLength value="20"/>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+								<xs:element name="NAME" minOccurs="1" maxOccurs="1">
+									<xs:complexType>
+										<xs:sequence>
+											<xs:element name="OCCUPANT_NAME" minOccurs="1" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:minLength value="1"/>
+														<xs:maxLength value="20"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element>
+										</xs:sequence>
+									</xs:complexType>
+								</xs:element>
+								<xs:element name="CONTACT_DETAILS" minOccurs="1" maxOccurs="1">
+									<xs:complexType>
+										<xs:sequence>
+											<xs:element name="FIRST_NAME" minOccurs="1" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:maxLength value="20"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element>
+											<xs:element name="LAST_NAME" minOccurs="1" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:maxLength value="20"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element>
+											<xs:element name="WORK_NUMBER" minOccurs="0" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:maxLength value="20"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element>
+											<xs:element name="HOME_NUMBER" minOccurs="0" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:maxLength value="20"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element>
+											<xs:element name="MOBILE_NUMBER" minOccurs="0" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:maxLength value="20"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element>
+											<xs:element name="EMAIL" minOccurs="0" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:maxLength value="40"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element>
+										</xs:sequence>
+									</xs:complexType>
+								</xs:element>
+							</xs:sequence>
+						</xs:complexType>
+					</xs:element>
+					<xs:element name="PRIMARY_SERVICE" minOccurs="1" maxOccurs="1">
+						<xs:complexType>
+							<xs:sequence>
+								<xs:element name="SERVICE_IDENTIFIER" minOccurs="0" maxOccurs="1">
+									<xs:complexType>
+										<xs:sequence>
+											<xs:element name="EIRCODE" minOccurs="0" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:maxLength value="8"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element>
+										</xs:sequence>
+									</xs:complexType>
+								</xs:element>
+								<xs:element name="ACTION_FLAG" minOccurs="1" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:maxLength value="1"/>
+											<xs:enumeration value="P"/>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+								<xs:element name="SERVICE_CLASS" minOccurs="1" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:maxLength value="4"/>
+											<xs:enumeration value="SFTC"/>
+											<xs:enumeration value="SFTH"/>
+											<xs:enumeration value="SFIB"/>
+											<xs:enumeration value="NFIB"/>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+								<xs:element name="SERVICE_CODE" minOccurs="1" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:maxLength value="9"/>
+											<xs:enumeration value="SLS150"/>
+											<xs:enumeration value="SLS500"/>
+											<xs:enumeration value="SLS1GB"/>
+											<xs:enumeration value="SLS150P"/>
+											<xs:enumeration value="SLS500P"/>
+											<xs:enumeration value="SLS1GBP"/>
+											<xs:enumeration value="WBPN150"/>
+											<xs:enumeration value="WBPN300"/>
+											<xs:enumeration value="WBPN500"/>
+											<xs:enumeration value="WBPN1GB"/>
+											<xs:enumeration value="WBCN"/>
+											<xs:enumeration value="WBASLS150"/>
+											<xs:enumeration value="WBASLS500"/>
+											<xs:enumeration value="WBASLS1GB"/>
+											<xs:enumeration value="WBAPN150"/>
+											<xs:enumeration value="WBAPN300"/>
+											<xs:enumeration value="WBAPN500"/>
+											<xs:enumeration value="WBAPN1GB"/>
+											<xs:enumeration value="WBACN"/>
+											<xs:enumeration value="WBBSLS150"/>
+											<xs:enumeration value="WBBSLS500"/>
+											<xs:enumeration value="WBBSLS1GB"/>
+											<xs:enumeration value="WBBPN150"/>
+											<xs:enumeration value="WBBPN300"/>
+											<xs:enumeration value="WBBPN500"/>
+											<xs:enumeration value="WBBPN1GB"/>
+											<xs:enumeration value="WBBCN"/>
+											<xs:enumeration value="NBICS"/>
+											<xs:enumeration value="NBICP"/>
+											<xs:enumeration value="NBICE"/>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+								<xs:element name="LOCATION_DESCRIPTION" minOccurs="0" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:maxLength value="20"/>
+													</xs:restriction>
+												</xs:simpleType>
+								</xs:element>
+								<xs:element name="TECHNICIAN_NOTES" minOccurs="0" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:maxLength value="512"/>
+													</xs:restriction>
+												</xs:simpleType>
+								</xs:element>
+								<xs:element name="ADDITIONAL_SERVICES" minOccurs="0" maxOccurs="1">
+									<xs:complexType>
+										<xs:sequence>
+											<xs:element name="SERVICE_DETAILS" minOccurs="1" maxOccurs="unbounded">
+												<xs:complexType>
+													<xs:sequence>
+														<xs:element name="SERVICE_CLASS" minOccurs="1" maxOccurs="1">
+															<xs:simpleType>
+																<xs:restriction base="xs:string">
+																	<xs:maxLength value="8"/>
+																	<xs:enumeration value="INSTALL"/>
+																	<xs:enumeration value="SLA"/>
+																	<xs:enumeration value="BAS"/>
+																	<xs:enumeration value="MNGD_CPE"/>
+																</xs:restriction>
+															</xs:simpleType>
+														</xs:element>
+														<xs:element name="SERVICE_CODE" minOccurs="1" maxOccurs="1">
+															<xs:simpleType>
+																<xs:restriction base="xs:string">
+																	<xs:maxLength value="20"/>
+																	<xs:enumeration value="MSRDPE"/>
+																	<xs:enumeration value="STANDARD"/>
+																	<xs:enumeration value="PRIORITY"/>
+																	<xs:enumeration value="MCASTTV"/>
+																	<xs:enumeration value="ROUTER"/>
+																	<xs:enumeration value="WIREDTV"/>
+																	<xs:enumeration value="WIRELESSTV"/>
+																	<xs:enumeration value="PHONE"/>
+																	<xs:enumeration value="ADDWIRING"/>
+																	<xs:enumeration value="ESLAFF"/>
+																	<xs:enumeration value="INHOME"/>
+																	<xs:enumeration value="BT_MNGD"/>
+																	<xs:enumeration value="CUST_MNGD"/>
+																</xs:restriction>
+															</xs:simpleType>
+														</xs:element>
+														<xs:element name="ACTION_FLAG" minOccurs="1" maxOccurs="1">
+															<xs:simpleType>
+																<xs:restriction base="xs:string">
+																	<xs:maxLength value="1"/>
+																	<xs:enumeration value="P"/>
+																</xs:restriction>
+															</xs:simpleType>
+														</xs:element>
+														<xs:element name="QUANTITY" minOccurs="1" maxOccurs="1">
+															<xs:simpleType>
+																<xs:restriction base="xs:integer">
+																	<xs:totalDigits value="3"/>
+																</xs:restriction>
+															</xs:simpleType>
+														</xs:element>
+													</xs:sequence>
+												</xs:complexType>
+											</xs:element>
+										</xs:sequence>
+									</xs:complexType>
+								</xs:element>
+								<xs:element name="VOIP_SERVICE" minOccurs="0" maxOccurs="1">
+									<xs:complexType>
+										<xs:sequence>
+											<!-- <xs:element name="ACCOUNT_NUMBER" minOccurs="0" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:minLength value="1"/>
+														<xs:maxLength value="20"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element> -->
+											<xs:element name="SERVICE_IDENTIFIER" minOccurs="0" maxOccurs="1">
+												<xs:complexType>
+													<xs:sequence>
+														<xs:element name="EIRCODE" minOccurs="1" maxOccurs="1">
+															<xs:simpleType>
+																<xs:restriction base="xs:string">
+																	<xs:maxLength value="8"/>
+																</xs:restriction>
+															</xs:simpleType>
+														</xs:element>
+													</xs:sequence>
+												</xs:complexType>
+											</xs:element>
+											<xs:element name="ACTION_FLAG" minOccurs="1" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:maxLength value="3"/>
+														<xs:enumeration value="P"/>
+														<xs:enumeration value="RP"/>
+														<xs:enumeration value="RV"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element>
+											<xs:element name="SERVICE_CLASS" minOccurs="1" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:maxLength value="4"/>
+														<xs:enumeration value="VOIP"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element>
+											<xs:element name="USERNAME" minOccurs="1" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:maxLength value="44"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element>
+											<xs:element name="PASSWORD" minOccurs="1" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:maxLength value="64"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element>
+											<xs:element name="ADDITIONAL_SERVICES" minOccurs="0" maxOccurs="1">
+													<xs:complexType>
+														<xs:sequence>
+															<xs:element name="SERVICE_DETAILS" minOccurs="0" maxOccurs="unbounded">
+																<xs:complexType>
+																	<xs:sequence>
+																		<xs:element name="SERVICE_CLASS" minOccurs="1" maxOccurs="1">
+																			<xs:simpleType>
+																				<xs:restriction base="xs:string">
+																					<xs:maxLength value="8"/>
+																					<xs:enumeration value="BTAS"/>
+																				</xs:restriction>
+																			</xs:simpleType>
+																		</xs:element>
+																		<xs:element name="SERVICE_CODE" minOccurs="1" maxOccurs="1">
+																			<xs:simpleType>
+																				<xs:restriction base="xs:string">
+																					<xs:maxLength value="20"/>
+																				</xs:restriction>
+																			</xs:simpleType>
+																		</xs:element>
+																		<xs:element name="ACTION_FLAG" minOccurs="1" maxOccurs="1">
+																			<xs:simpleType>
+																				<xs:restriction base="xs:string">
+																					<xs:maxLength value="2"/>
+																					<xs:enumeration value="P"/>
+																				</xs:restriction>
+																			</xs:simpleType>
+																		</xs:element>
+																		<xs:element name="QUANTITY" minOccurs="0" maxOccurs="1">
+																			<xs:simpleType>
+																				<xs:restriction base="xs:integer">
+																					<xs:totalDigits value="3"/>
+																				</xs:restriction>
+																			</xs:simpleType>
+																		</xs:element>
+																		<xs:element name="SERVICE_ATTRIBUTES" minOccurs="0" maxOccurs="1">
+																			<xs:complexType>
+																				<xs:sequence>
+																					<xs:element name="ATTRIBUTE" minOccurs="1" maxOccurs="unbounded">
+																						<xs:complexType>
+																							<xs:sequence>
+																								<xs:element name="NAME" minOccurs="1" maxOccurs="1">
+																									<xs:simpleType>
+																										<xs:restriction base="xs:string">
+																											<xs:maxLength value="50"/>
+																										</xs:restriction>
+																									</xs:simpleType>
+																								</xs:element>
+																								<xs:element name="VALUE" minOccurs="1" maxOccurs="1">
+																									<xs:simpleType>
+																										<xs:restriction base="xs:string">
+																											<xs:maxLength value="200"/>
+																										</xs:restriction>
+																									</xs:simpleType>
+																								</xs:element>
+																							</xs:sequence>
+																						</xs:complexType>
+																					</xs:element>
+																				</xs:sequence>
+																			</xs:complexType>
+																		</xs:element>
+																	</xs:sequence>
+																</xs:complexType>
+															</xs:element>
+														</xs:sequence>
+													</xs:complexType>
+												</xs:element>
+										</xs:sequence>
+									</xs:complexType>
+								</xs:element>
+							</xs:sequence>
+						</xs:complexType>
+					</xs:element>
+					<xs:element name="REF_PRIMARY_SERVICE" minOccurs="0" maxOccurs="1">
+						<xs:complexType>
+							<xs:sequence>
+								<xs:element name="SERVICE_IDENTIFIER" minOccurs="0" maxOccurs="1">
+									<xs:complexType>
+										<xs:sequence>
+											<xs:element name="ACCOUNT_NUMBER" minOccurs="0" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:minLength value="1"/>
+														<xs:maxLength value="20"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element>
+											<xs:element name="TELE_NO" minOccurs="0" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:maxLength value="20"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element>
+											<xs:element name="EIRCODE" minOccurs="0" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:maxLength value="8"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element>
+										</xs:sequence>
+									</xs:complexType>
+								</xs:element>
+								<xs:element name="ACTION_FLAG" minOccurs="0" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:maxLength value="1"/>
+											<xs:enumeration value="C"/>
+											<xs:enumeration value="G"/>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+								<xs:element name="SERVICE_CLASS" minOccurs="1" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:maxLength value="4"/>
+											<xs:enumeration value="WLR"/>
+											<xs:enumeration value="ULMP"/>
+											<xs:enumeration value="SFTH"/>
+											<xs:enumeration value="SFTC"/>
+											<xs:enumeration value="SADL"/>
+											<xs:enumeration value="SFIB"/>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+							</xs:sequence>
+						</xs:complexType>
+					</xs:element>
+					<xs:element name="REF_VOICE_SERVICE" minOccurs="0" maxOccurs="1">
+						<xs:complexType>
+							<xs:sequence>
+								<xs:element name="SERVICE_IDENTIFIER" minOccurs="1" maxOccurs="1">
+									<xs:complexType>
+										<xs:sequence>
+											<xs:element name="ACCOUNT_NUMBER" minOccurs="0" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:maxLength value="20"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element>
+											<xs:element name="TELE_NO" minOccurs="1" maxOccurs="1">
+												<xs:simpleType>
+													<xs:restriction base="xs:string">
+														<xs:maxLength value="20"/>
+													</xs:restriction>
+												</xs:simpleType>
+											</xs:element>
+										</xs:sequence>
+									</xs:complexType>
+								</xs:element>
+								<xs:element name="ACTION_FLAG" minOccurs="1" maxOccurs="1">
+									<xs:simpleType>
+										<xs:restriction base="xs:string">
+											<xs:maxLength value="3"/>
+											<xs:enumeration value="G"/>
+										</xs:restriction>
+									</xs:simpleType>
+								</xs:element>
+							</xs:sequence>
+						</xs:complexType>
+					</xs:element>
+				</xs:sequence>
+			</xs:complexType>
+		</xs:element>
+	</xs:sequence>
+</xs:complexType>
+<xs:complexType name="PFIBOrderRequest">
+		<xs:sequence>
+			<xs:element name="VERSION" type="xs:string" minOccurs="1" maxOccurs="1"/>
+			<xs:element name="ORDER" type="schema:PFIBORDERTYPE" minOccurs="1" maxOccurs="1"/>
+		</xs:sequence>
+</xs:complexType>
+<xs:element name="PFIB" type="schema:PFIBOrderRequest"/>
+
+</xs:schema>

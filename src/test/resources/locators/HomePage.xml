@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<locators>
+	<C4C>
+		<Username name="User Name" image="Testing">New Value</Username>
+		<Password>id=password</Password>
+		<Loginbutton>//*[@type='submit']</Loginbutton>
+		<Userinfo>//*[@id="gen_menu_6"]</Userinfo>
+		<skipwarning>//a[text()='Continue']</skipwarning>
+		<UserProfile>id=shell-header-user-image</UserProfile>
+		<Logout>//bdi[text()='Sign Out']</Logout>
+	</C4C>
+	<Explore>
+		<Username>id=userId</Username>
+		<Password>id=password</Password>
+		<Loginbutton>id=Submit</Loginbutton>
+		<Userinfo>//*[@id="gen_menu_6"]</Userinfo>
+		<skipwarning>//a[text()='Continue']</skipwarning>
+		<UserProfile>//span[contains(@class,'IconMenu')]/parent::*/parent::*
+		</UserProfile>
+		<Logout>//td[text()='Log Out']</Logout>
+	</Explore>
+</locators>

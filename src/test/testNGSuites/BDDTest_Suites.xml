@@ -1,0 +1,26 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite thread-count="2" data-provider-thread-count="2" parallel="tests"  verbose="1" name="Unified Test" annotations="JDK">
+
+    <test name="BDD- Web" junit="false" preserve-order="true">
+        <parameter name = "Browser" value="chrome"/>
+        <classes>
+            <class name="bddRunner.DemoRunner">
+            </class>
+        </classes>
+    </test>
+    <test name="BDD- Web2" junit="false" preserve-order="true">
+        <parameter name = "Browser" value="Firefox"/>
+        <classes>
+            <class name="bddRunner.DemoRunner2">
+            </class>
+        </classes>
+    </test>
+    <test name="BDD- Others" junit="false" preserve-order="true">
+        <parameter name = "Browser" value="Firefox"/>
+        <classes>
+            <class name="bddRunner.DemoRunner3">
+            </class>
+        </classes>
+    </test>
+</suite>
+

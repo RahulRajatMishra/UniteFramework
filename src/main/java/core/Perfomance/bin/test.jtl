@@ -1,0 +1,7 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1596989783551,1169,launch,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,"Number of samples in transaction : 1, number of failing samples : 1",Thread Group 1-1,,false,,2795,0,1,1,null,0,242,1169
+1596989783755,1169,https://www.saksoft.com/,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:8888 [/127.0.0.1] failed: Connection refused: connect,Thread Group 1-1,text,false,,2795,0,1,1,https://www.saksoft.com/,0,0,1169
+1596989784965,15508,services,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,498341,1248,1,1,null,0,54183,3271
+1596989798929,6251,https://www.saksoft.com/application-services/,200,OK,Thread Group 1-1,text,true,,172398,379,1,1,https://www.saksoft.com/application-services/,4033,0,2010
+1596989830999,4904,https://www.saksoft.com/information-management-services/,200,OK,Thread Group 1-1,text,true,,152753,442,1,1,https://www.saksoft.com/information-management-services/,2961,0,630
+1596989850302,4353,https://www.saksoft.com/testing-services/,200,OK,Thread Group 1-1,text,true,,173190,427,1,1,https://www.saksoft.com/testing-services/,2416,0,631

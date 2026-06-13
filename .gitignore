@@ -1,0 +1,10 @@
+/target/
+/test-output/
+/test-results/
+/ExtentReports/
+/.idea
+.project
+src/test/java/utils/PublishingMessage.java
+src/test/java/utils/Slackintegration.java
+src/test/java/utils/Test.java
+src/main/java/WordEditor.java

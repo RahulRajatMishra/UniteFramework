@@ -1,0 +1,55 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<!--Before Suite  STCM-->
+
+<suite thread-count="1" data-provider-thread-count="1" verbose="1" name="Unified Test" annotations="JDK">
+<!--Before Test-->
+
+<!--<test name="SiguePay_HappyPath" junit="false" preserve-order="true">-->
+<!--            <parameter name = "Mapp" value="Siguepay_v2.16.3(36) (1).apk"/>-->
+<!--            <parameter name = "appActivity" value="com.sigue.siguepay.SplashScreenActivity"/>-->
+<!--            <parameter name = "appPackage" value="org.wikipedia.alpha"/>-->
+<!--            <parameter name = "device" value="b48aa206"/>-->
+<!--            <parameter name = "version" value="10"/>-->
+<!--            <parameter name = "Automator" value="UiAutomator1"/>-->
+<!--            <parameter name = "Browser" value="chrome"/>-->
+<!--            <parameter name = "Proxy" value="false"/>-->
+<!--        <classes>-->
+<!--            <class name="bddRunner.DemoRunner">-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+<!--    <test name="SiguePay_HappyPath_Web-Chrome" junit="false" preserve-order="true">-->
+<!--        <parameter name = "Browser" value="chrome"/>-->
+<!--        <parameter name = "Proxy" value="false"/>-->
+<!--        <classes>-->
+<!--            <class name="bddRunner.DemoRunnerWeb">-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+<!--    <test name="SiguePay_HappyPath_Web-FireFox" junit="false" preserve-order="true">-->
+<!--        <parameter name = "Browser" value="firefox"/>-->
+<!--        <parameter name = "Proxy" value="false"/>-->
+<!--        <classes>-->
+<!--            <class name="bddRunner.DemoRunnerWeb2">-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+    <test name="TDD- DESKTOP" junit="false" preserve-order="true">
+        <parameter name = "App" value="C:\Users\ashwanis\AppData\Local\Apps\2.0\JNC8E2GL.RAD\Q6DTHZP2.RJ2\sigu..tion_0000000000000000_0003.0001_3d296c2dff3e051f\SigueLinkUI_NetCore.exe"/>
+
+        <classes>
+            <class name="bddRunner.DemoRunnerWeb4"></class>
+        </classes>
+    </test>
+<!--    <test name="SiguePay_HappyPath_Web-FireFox" junit="false" preserve-order="true">-->
+<!--            <parameter name = "Browser" value="firefox"/>-->
+<!--            <parameter name = "Proxy" value="false"/>-->
+<!--            <classes>-->
+<!--                <class name="bddRunner.DemoRunnerWeb3">-->
+<!--                </class>-->
+<!--            </classes>-->
+<!--        </test>-->
+</suite>
+
+<!--After Suite-->
+
